@@ -157,7 +157,11 @@
     "https://newdecr.com/20-minute-colcannon-fast-creamy-irish-mashed-potatoes/",
     "https://newdecr.com/shamrock-cupcakes-the-trick-to-perfectly-smooth-green-frosting/",
     "https://newdecr.com/bistro-style-comfort-at-home-rich-baileys-cheesecake/",
-    "https://newdecr.com/warm-family-tradition-classic-irish-stew-recipe/"
+    "https://newdecr.com/warm-family-tradition-classic-irish-stew-recipe/",
+    "https://newdecr.com/rustic-homemade-irish-soda-bread-an-effortless-classic/",
+    "https://newdecr.com/easy-shamrock-sugar-cookies-a-sweet-weeknight-treat/",
+    "https://newdecr.com/no-complex-steps-straightforward-gingerbread-cheesecake/",
+    "https://newdecr.com/back-to-basics-flawless-southern-buttermilk-fried-chicken/"
   ],
   "recipes": {
     "spooky-witch-finger-cookies-a-family-sunday-dinner-treat": {
@@ -1751,6 +1755,46 @@
       "first_seen_date": "2026-11-28",
       "is_new": false,
       "lastmod": "2026-11-27T07:49:48+00:00"
+    },
+    "rustic-homemade-irish-soda-bread-an-effortless-classic": {
+      "slug": "rustic-homemade-irish-soda-bread-an-effortless-classic",
+      "title": "Rustic Homemade Irish Soda Bread an Effortless Classic",
+      "url": "https://newdecr.com/rustic-homemade-irish-soda-bread-an-effortless-classic/",
+      "last_pinned_date": null,
+      "times_pinned": 0,
+      "first_seen_date": "2026-12-05",
+      "is_new": true,
+      "lastmod": "2026-12-04T08:30:41+00:00"
+    },
+    "easy-shamrock-sugar-cookies-a-sweet-weeknight-treat": {
+      "slug": "easy-shamrock-sugar-cookies-a-sweet-weeknight-treat",
+      "title": "Easy Shamrock Sugar Cookies a Sweet Weeknight Treat",
+      "url": "https://newdecr.com/easy-shamrock-sugar-cookies-a-sweet-weeknight-treat/",
+      "last_pinned_date": null,
+      "times_pinned": 0,
+      "first_seen_date": "2026-12-05",
+      "is_new": true,
+      "lastmod": "2026-12-04T09:09:36+00:00"
+    },
+    "no-complex-steps-straightforward-gingerbread-cheesecake": {
+      "slug": "no-complex-steps-straightforward-gingerbread-cheesecake",
+      "title": "No Complex Steps Straightforward Gingerbread Cheesecake",
+      "url": "https://newdecr.com/no-complex-steps-straightforward-gingerbread-cheesecake/",
+      "last_pinned_date": null,
+      "times_pinned": 0,
+      "first_seen_date": "2026-12-05",
+      "is_new": true,
+      "lastmod": "2026-12-04T19:17:50+00:00"
+    },
+    "back-to-basics-flawless-southern-buttermilk-fried-chicken": {
+      "slug": "back-to-basics-flawless-southern-buttermilk-fried-chicken",
+      "title": "Back to Basics Flawless Southern Buttermilk Fried Chicken",
+      "url": "https://newdecr.com/back-to-basics-flawless-southern-buttermilk-fried-chicken/",
+      "last_pinned_date": null,
+      "times_pinned": 0,
+      "first_seen_date": "2026-12-05",
+      "is_new": true,
+      "lastmod": "2026-12-04T19:37:35+00:00"
     }
   },
   "pending_messages": {
@@ -3546,6 +3590,212 @@
       },
       "thinPoolWarning": false,
       "eligiblePoolSize": 107
+    },
+    "2026-12-05": {
+      "date": "2026-12-05",
+      "recipes": [
+        {
+          "slug": "unforgettably-flavorful-gluten-free-pumpkin-muffins",
+          "title": "Unforgettably Flavorful Gluten Free Pumpkin Muffins",
+          "url": "https://newdecr.com/unforgettably-flavorful-gluten-free-pumpkin-muffins/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-10-02T06:37:56+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "mess-free-classic-pecan-pie-a-clean-kitchen-bake",
+          "title": "Mess Free Classic Pecan Pie a Clean Kitchen Bake",
+          "url": "https://newdecr.com/mess-free-classic-pecan-pie-a-clean-kitchen-bake/",
+          "last_pinned_date": "2026-11-27",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-12T08:23:17+00:00",
+          "days_since_pinned": 8
+        },
+        {
+          "slug": "cajun-potato-soup-your-new-favorite-comfort-food",
+          "title": "Cajun Potato Soup Comfort Food",
+          "url": "https://newdecr.com/cajun-potato-soup-your-new-favorite-comfort-food/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-04-20T19:56:59+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "pumpkin-tres-leches-cake-effortless-dessert-magic",
+          "title": "Pumpkin Tres Leches Cake Effortless Dessert Magic",
+          "url": "https://newdecr.com/pumpkin-tres-leches-cake-effortless-dessert-magic/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-09-28T18:49:01+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "your-new-favorite-spicy-bonchon-sauce-recipe",
+          "title": "Spicy Bonchon Sauce Recipe",
+          "url": "https://newdecr.com/your-new-favorite-spicy-bonchon-sauce-recipe/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-04-20T19:50:13+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish",
+          "title": "Crispy Garlic Parmesan Sweet Potato One of the Easiest Side Dish",
+          "url": "https://newdecr.com/crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-08-17T18:13:31+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "the-electric-blue-dream-your-guide-to-the-perfect-blue-lagoon-cocktail",
+          "title": "The Electric Blue Dream Blue Lagoon Cocktail",
+          "url": "https://newdecr.com/the-electric-blue-dream-your-guide-to-the-perfect-blue-lagoon-cocktail/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-04-20T19:54:39+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "5-ingredient-sausage-cheddar-stuffed-mushrooms-dinner-made-easy",
+          "title": "5 Ingredient Sausage Cheddar Stuffed Mushrooms Dinner Made Easy",
+          "url": "https://newdecr.com/5-ingredient-sausage-cheddar-stuffed-mushrooms-dinner-made-easy/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-10-31T06:01:35+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "my-go-to-one-pan-garlic-steak-tortellini-seriously-easy-dinner-done-right",
+          "title": "My Go to One Pan Garlic Steak Tortellini Seriously Easy Dinner Done Right",
+          "url": "https://newdecr.com/my-go-to-one-pan-garlic-steak-tortellini-seriously-easy-dinner-done-right/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-04-09T10:34:08+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "seriously-good-garlic-cheese-bread-breakfast-done-right",
+          "title": "Garlic Cheese Bread Breakfast Done Right",
+          "url": "https://newdecr.com/seriously-good-garlic-cheese-bread-breakfast-done-right/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-04-20T19:56:41+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "stress-free-cream-roll-recipe-delightfully-crispy-sweet",
+          "title": "Stress Free Cream Roll Recipe Delightfully Crispy Sweet",
+          "url": "https://newdecr.com/stress-free-cream-roll-recipe-delightfully-crispy-sweet/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-10-02T14:59:52+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "rustic-homemade-irish-soda-bread-an-effortless-classic",
+          "title": "Rustic Homemade Irish Soda Bread an Effortless Classic",
+          "url": "https://newdecr.com/rustic-homemade-irish-soda-bread-an-effortless-classic/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-12-05",
+          "is_new": true,
+          "lastmod": "2026-12-04T08:30:41+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "your-new-favorite-blueberry-cream-cheese-muffin-cake",
+          "title": "Blueberry Cream Cheese Muffin Cake",
+          "url": "https://newdecr.com/your-new-favorite-blueberry-cream-cheese-muffin-cake/",
+          "last_pinned_date": "2026-11-27",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-20T19:51:25+00:00",
+          "days_since_pinned": 8
+        },
+        {
+          "slug": "homemade-gulab-jamun-your-guide-of-sweet-perfection-of-indian-culture",
+          "title": "Homemade Gulab Jamun Your Guide of Sweet Perfection of Indian Culture",
+          "url": "https://newdecr.com/homemade-gulab-jamun-your-guide-of-sweet-perfection-of-indian-culture/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-08-04T04:55:07+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "air-fryer-crispy-mini-blooming-onions",
+          "title": "Air Fryer Crispy Mini Blooming Onions",
+          "url": "https://newdecr.com/air-fryer-crispy-mini-blooming-onions/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-04-20T20:01:48+00:00",
+          "days_since_pinned": null
+        }
+      ],
+      "itemStatuses": {
+        "unforgettably-flavorful-gluten-free-pumpkin-muffins": "pending",
+        "mess-free-classic-pecan-pie-a-clean-kitchen-bake": "pending",
+        "cajun-potato-soup-your-new-favorite-comfort-food": "pending",
+        "pumpkin-tres-leches-cake-effortless-dessert-magic": "pending",
+        "your-new-favorite-spicy-bonchon-sauce-recipe": "pending",
+        "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish": "pending",
+        "the-electric-blue-dream-your-guide-to-the-perfect-blue-lagoon-cocktail": "pending",
+        "5-ingredient-sausage-cheddar-stuffed-mushrooms-dinner-made-easy": "pending",
+        "my-go-to-one-pan-garlic-steak-tortellini-seriously-easy-dinner-done-right": "pending",
+        "seriously-good-garlic-cheese-bread-breakfast-done-right": "pending",
+        "stress-free-cream-roll-recipe-delightfully-crispy-sweet": "pending",
+        "rustic-homemade-irish-soda-bread-an-effortless-classic": "pending",
+        "your-new-favorite-blueberry-cream-cheese-muffin-cake": "pending",
+        "homemade-gulab-jamun-your-guide-of-sweet-perfection-of-indian-culture": "pending",
+        "air-fryer-crispy-mini-blooming-onions": "pending"
+      },
+      "cardMessageIds": {
+        "unforgettably-flavorful-gluten-free-pumpkin-muffins": 2147,
+        "mess-free-classic-pecan-pie-a-clean-kitchen-bake": 2148,
+        "cajun-potato-soup-your-new-favorite-comfort-food": 2149,
+        "pumpkin-tres-leches-cake-effortless-dessert-magic": 2150,
+        "your-new-favorite-spicy-bonchon-sauce-recipe": 2151,
+        "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish": 2152,
+        "the-electric-blue-dream-your-guide-to-the-perfect-blue-lagoon-cocktail": 2153,
+        "5-ingredient-sausage-cheddar-stuffed-mushrooms-dinner-made-easy": 2154,
+        "my-go-to-one-pan-garlic-steak-tortellini-seriously-easy-dinner-done-right": 2155,
+        "seriously-good-garlic-cheese-bread-breakfast-done-right": 2156,
+        "stress-free-cream-roll-recipe-delightfully-crispy-sweet": 2157,
+        "rustic-homemade-irish-soda-bread-an-effortless-classic": 2158,
+        "your-new-favorite-blueberry-cream-cheese-muffin-cake": 2159,
+        "homemade-gulab-jamun-your-guide-of-sweet-perfection-of-indian-culture": 2160,
+        "air-fryer-crispy-mini-blooming-onions": 2161
+      },
+      "thinPoolWarning": false,
+      "eligiblePoolSize": 82
     }
   },
   "daily_selections": {
@@ -3700,6 +3950,23 @@
       "the-holiday-mini-sliders-bar-your-easy-crowd-pleaser",
       "crispy-air-fryer-fried-pickles-super-easy-15-min-snack",
       "comforting-pumpkin-shepherds-pie-comforting-fall-meal"
+    ],
+    "2026-12-05": [
+      "unforgettably-flavorful-gluten-free-pumpkin-muffins",
+      "mess-free-classic-pecan-pie-a-clean-kitchen-bake",
+      "cajun-potato-soup-your-new-favorite-comfort-food",
+      "pumpkin-tres-leches-cake-effortless-dessert-magic",
+      "your-new-favorite-spicy-bonchon-sauce-recipe",
+      "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish",
+      "the-electric-blue-dream-your-guide-to-the-perfect-blue-lagoon-cocktail",
+      "5-ingredient-sausage-cheddar-stuffed-mushrooms-dinner-made-easy",
+      "my-go-to-one-pan-garlic-steak-tortellini-seriously-easy-dinner-done-right",
+      "seriously-good-garlic-cheese-bread-breakfast-done-right",
+      "stress-free-cream-roll-recipe-delightfully-crispy-sweet",
+      "rustic-homemade-irish-soda-bread-an-effortless-classic",
+      "your-new-favorite-blueberry-cream-cheese-muffin-cake",
+      "homemade-gulab-jamun-your-guide-of-sweet-perfection-of-indian-culture",
+      "air-fryer-crispy-mini-blooming-onions"
     ]
   }
 }
