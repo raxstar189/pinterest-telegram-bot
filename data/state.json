@@ -4419,6 +4419,212 @@
       },
       "thinPoolWarning": false,
       "eligiblePoolSize": 99
+    },
+    "2026-12-09": {
+      "date": "2026-12-09",
+      "recipes": [
+        {
+          "slug": "mushroom-stuffed-chicken-breast-your-new-weeknight-favorite",
+          "title": "Mushroom Stuffed Chicken Breast Your New Weeknight Favorite",
+          "url": "https://newdecr.com/mushroom-stuffed-chicken-breast-your-new-weeknight-favorite/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-04-20T20:04:16+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "20-minute-colcannon-fast-creamy-irish-mashed-potatoes",
+          "title": "20 Minute Colcannon Fast Creamy Irish Mashed Potatoes",
+          "url": "https://newdecr.com/20-minute-colcannon-fast-creamy-irish-mashed-potatoes/",
+          "last_pinned_date": "2026-11-30",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-27",
+          "is_new": false,
+          "lastmod": "2026-11-26T11:05:06+00:00",
+          "days_since_pinned": 9
+        },
+        {
+          "slug": "warm-family-tradition-perfect-mango-sticky-rice-recipe",
+          "title": "Warm Family Tradition Perfect Mango Sticky Rice Recipe",
+          "url": "https://newdecr.com/warm-family-tradition-perfect-mango-sticky-rice-recipe/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-09-16T19:44:44+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "caramel-apple-perfection-season-favorite",
+          "title": "Caramel Apple Perfection Season Favorite",
+          "url": "https://newdecr.com/caramel-apple-perfection-season-favorite/",
+          "last_pinned_date": "2026-11-30",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-23T06:31:08+00:00",
+          "days_since_pinned": 9
+        },
+        {
+          "slug": "crispy-air-fryer-shrimp-toast-your-new-favorite-easy-appetizer",
+          "title": "Crispy Air Fryer Shrimp Toast Easy Appetizer",
+          "url": "https://newdecr.com/crispy-air-fryer-shrimp-toast-your-new-favorite-easy-appetizer/",
+          "last_pinned_date": "2026-11-28",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-20T19:48:05+00:00",
+          "days_since_pinned": 11
+        },
+        {
+          "slug": "how-to-make-puff-pastry-patties-in-haitian-style",
+          "title": "Puff Pastry Patties in Haitian Style",
+          "url": "https://newdecr.com/how-to-make-puff-pastry-patties-in-haitian-style/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-06-02T17:38:23+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "this-cute-critter-cake-for-kids-is-sure-to-make-them-smile",
+          "title": "This Cute Critter Cake for Kids Is Sure to Make Them Smile",
+          "url": "https://newdecr.com/this-cute-critter-cake-for-kids-is-sure-to-make-them-smile/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-08-05T06:45:10+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "hands-down-the-best-honey-baked-ham-youll-ever-make",
+          "title": "Hands Down the Best Honey Baked Ham Youll Ever Make",
+          "url": "https://newdecr.com/hands-down-the-best-honey-baked-ham-youll-ever-make/",
+          "last_pinned_date": "2026-11-28",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-10-09T05:22:30+00:00",
+          "days_since_pinned": 11
+        },
+        {
+          "slug": "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding",
+          "title": "Escape to the Tropics with This Easy Pina Colada Chia Pudding",
+          "url": "https://newdecr.com/escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-08-27T16:19:22+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "crispy-air-fried-chicken-dumplings-current-new-favorite-appetiser",
+          "title": "Crispy Air Fried Chicken Dumplings Current New Favorite Appetiser",
+          "url": "https://newdecr.com/crispy-air-fried-chicken-dumplings-current-new-favorite-appetiser/",
+          "last_pinned_date": "2026-11-27",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-07-01T04:07:10+00:00",
+          "days_since_pinned": 12
+        },
+        {
+          "slug": "everyones-favorite-sweet-soft-spongy-honey-buns",
+          "title": "Everyones Favorite Sweet Soft Spongy Honey Buns",
+          "url": "https://newdecr.com/everyones-favorite-sweet-soft-spongy-honey-buns/",
+          "last_pinned_date": "2026-12-02",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-05T15:43:40+00:00",
+          "days_since_pinned": 7
+        },
+        {
+          "slug": "youll-never-make-bad-potato-wedges-ever-again",
+          "title": "Youll Never Make Bad Potato Wedges Ever Again",
+          "url": "https://newdecr.com/youll-never-make-bad-potato-wedges-ever-again/",
+          "last_pinned_date": "2026-11-30",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-26T07:10:06+00:00",
+          "days_since_pinned": 9
+        },
+        {
+          "slug": "the-best-chicken-avocado-cherry-tomato-salad-easy-fresh",
+          "title": "The Best Chicken Avocado Cherry Tomato Salad Easy Fresh",
+          "url": "https://newdecr.com/the-best-chicken-avocado-cherry-tomato-salad-easy-fresh/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-04-20T19:50:00+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "insanely-good-baked-brie-with-cranberry-super-easy-party-appetizer",
+          "title": "Insanely Good Baked Brie with Cranberry Super Easy Party Appetizer",
+          "url": "https://newdecr.com/insanely-good-baked-brie-with-cranberry-super-easy-party-appetizer/",
+          "last_pinned_date": "2026-11-28",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-10-31T18:05:32+00:00",
+          "days_since_pinned": 11
+        },
+        {
+          "slug": "the-versatile-chocolate-panna-cotta-serve-any-way-you-like",
+          "title": "The Versatile Chocolate Panna Cotta Serve Any Way You Like",
+          "url": "https://newdecr.com/the-versatile-chocolate-panna-cotta-serve-any-way-you-like/",
+          "last_pinned_date": "2026-11-30",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-10-31T06:54:17+00:00",
+          "days_since_pinned": 9
+        }
+      ],
+      "itemStatuses": {
+        "mushroom-stuffed-chicken-breast-your-new-weeknight-favorite": "pending",
+        "20-minute-colcannon-fast-creamy-irish-mashed-potatoes": "pending",
+        "warm-family-tradition-perfect-mango-sticky-rice-recipe": "pending",
+        "caramel-apple-perfection-season-favorite": "pending",
+        "crispy-air-fryer-shrimp-toast-your-new-favorite-easy-appetizer": "pending",
+        "how-to-make-puff-pastry-patties-in-haitian-style": "pending",
+        "this-cute-critter-cake-for-kids-is-sure-to-make-them-smile": "pending",
+        "hands-down-the-best-honey-baked-ham-youll-ever-make": "pending",
+        "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding": "pending",
+        "crispy-air-fried-chicken-dumplings-current-new-favorite-appetiser": "pending",
+        "everyones-favorite-sweet-soft-spongy-honey-buns": "pending",
+        "youll-never-make-bad-potato-wedges-ever-again": "pending",
+        "the-best-chicken-avocado-cherry-tomato-salad-easy-fresh": "pending",
+        "insanely-good-baked-brie-with-cranberry-super-easy-party-appetizer": "pending",
+        "the-versatile-chocolate-panna-cotta-serve-any-way-you-like": "pending"
+      },
+      "cardMessageIds": {
+        "mushroom-stuffed-chicken-breast-your-new-weeknight-favorite": 2211,
+        "20-minute-colcannon-fast-creamy-irish-mashed-potatoes": 2212,
+        "warm-family-tradition-perfect-mango-sticky-rice-recipe": 2213,
+        "caramel-apple-perfection-season-favorite": 2214,
+        "crispy-air-fryer-shrimp-toast-your-new-favorite-easy-appetizer": 2215,
+        "how-to-make-puff-pastry-patties-in-haitian-style": 2216,
+        "this-cute-critter-cake-for-kids-is-sure-to-make-them-smile": 2217,
+        "hands-down-the-best-honey-baked-ham-youll-ever-make": 2218,
+        "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding": 2219,
+        "crispy-air-fried-chicken-dumplings-current-new-favorite-appetiser": 2220,
+        "everyones-favorite-sweet-soft-spongy-honey-buns": 2221,
+        "youll-never-make-bad-potato-wedges-ever-again": 2222,
+        "the-best-chicken-avocado-cherry-tomato-salad-easy-fresh": 2223,
+        "insanely-good-baked-brie-with-cranberry-super-easy-party-appetizer": 2224,
+        "the-versatile-chocolate-panna-cotta-serve-any-way-you-like": 2225
+      },
+      "thinPoolWarning": false,
+      "eligiblePoolSize": 85
     }
   },
   "daily_selections": {
@@ -4641,6 +4847,23 @@
       "easy-duchess-potatoes-fluffy-and-full-of-flavor-evening-snacks",
       "fresh-vibrant-strawberry-shortcake-a-perfect-summer-treat",
       "seafood-chowmein-the-perfect-weeknight-delight"
+    ],
+    "2026-12-09": [
+      "mushroom-stuffed-chicken-breast-your-new-weeknight-favorite",
+      "20-minute-colcannon-fast-creamy-irish-mashed-potatoes",
+      "warm-family-tradition-perfect-mango-sticky-rice-recipe",
+      "caramel-apple-perfection-season-favorite",
+      "crispy-air-fryer-shrimp-toast-your-new-favorite-easy-appetizer",
+      "how-to-make-puff-pastry-patties-in-haitian-style",
+      "this-cute-critter-cake-for-kids-is-sure-to-make-them-smile",
+      "hands-down-the-best-honey-baked-ham-youll-ever-make",
+      "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding",
+      "crispy-air-fried-chicken-dumplings-current-new-favorite-appetiser",
+      "everyones-favorite-sweet-soft-spongy-honey-buns",
+      "youll-never-make-bad-potato-wedges-ever-again",
+      "the-best-chicken-avocado-cherry-tomato-salad-easy-fresh",
+      "insanely-good-baked-brie-with-cranberry-super-easy-party-appetizer",
+      "the-versatile-chocolate-panna-cotta-serve-any-way-you-like"
     ]
   }
 }
