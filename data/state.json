@@ -5033,6 +5033,210 @@
       },
       "thinPoolWarning": false,
       "eligiblePoolSize": 103
+    },
+    "2026-12-12": {
+      "date": "2026-12-12",
+      "recipes": [
+        {
+          "slug": "lets-make-delicious-homemade-eggnog-that-youll-crave-again",
+          "title": "Lets Make Delicious Homemade Eggnog That Youll Crave Again",
+          "url": "https://newdecr.com/lets-make-delicious-homemade-eggnog-that-youll-crave-again/",
+          "last_pinned_date": "2026-12-01",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-16T19:34:17+00:00",
+          "days_since_pinned": 11
+        },
+        {
+          "slug": "cajun-hot-honey-shrimp-better-than-storebought-so-easy",
+          "title": "Cajun Hot Honey Shrimp Better Than Storebought So Easy",
+          "url": "https://newdecr.com/cajun-hot-honey-shrimp-better-than-storebought-so-easy/",
+          "last_pinned_date": "2026-12-04",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-15T05:25:23+00:00",
+          "days_since_pinned": 8
+        },
+        {
+          "slug": "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding",
+          "title": "Escape to the Tropics with This Easy Pina Colada Chia Pudding",
+          "url": "https://newdecr.com/escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-08-27T16:19:22+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "5-ingredient-sausage-cheddar-stuffed-mushrooms-dinner-made-easy",
+          "title": "5 Ingredient Sausage Cheddar Stuffed Mushrooms Dinner Made Easy",
+          "url": "https://newdecr.com/5-ingredient-sausage-cheddar-stuffed-mushrooms-dinner-made-easy/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-10-31T06:01:35+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "fresh-mango-crepe-rolls-smooth-and-buttery-dessert",
+          "title": "Fresh Mango Crepe Rolls Smooth and Buttery Dessert",
+          "url": "https://newdecr.com/fresh-mango-crepe-rolls-smooth-and-buttery-dessert/",
+          "last_pinned_date": "2026-11-28",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-31T17:12:07+00:00",
+          "days_since_pinned": 14
+        },
+        {
+          "slug": "rustic-homemade-irish-soda-bread-an-effortless-classic",
+          "title": "Rustic Homemade Irish Soda Bread an Effortless Classic",
+          "url": "https://newdecr.com/rustic-homemade-irish-soda-bread-an-effortless-classic/",
+          "last_pinned_date": "2026-12-05",
+          "times_pinned": 1,
+          "first_seen_date": "2026-12-05",
+          "is_new": false,
+          "lastmod": "2026-12-04T08:30:41+00:00",
+          "days_since_pinned": 7
+        },
+        {
+          "slug": "surely-better-than-takeout-crispy-juicy-homemade-chicken-nuggets",
+          "title": "Surely Better Than Takeout Crispy Juicy Homemade Chicken Nuggets",
+          "url": "https://newdecr.com/surely-better-than-takeout-crispy-juicy-homemade-chicken-nuggets/",
+          "last_pinned_date": "2026-12-04",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-06-30T09:44:58+00:00",
+          "days_since_pinned": 8
+        },
+        {
+          "slug": "bakery-quality-fish-and-chips-crispy-perfection-at-home",
+          "title": "Bakery Quality Fish and Chips Crispy Perfection at Home",
+          "url": "https://newdecr.com/bakery-quality-fish-and-chips-crispy-perfection-at-home/",
+          "last_pinned_date": "2026-12-01",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-10-02T14:43:35+00:00",
+          "days_since_pinned": 11
+        },
+        {
+          "slug": "christmas-sugar-cookies-your-family-will-adore",
+          "title": "Christmas Sugar Cookies Your Family Will Adore",
+          "url": "https://newdecr.com/christmas-sugar-cookies-your-family-will-adore/",
+          "last_pinned_date": "2026-12-04",
+          "times_pinned": 4,
+          "is_new": false,
+          "days_since_pinned": 8
+        },
+        {
+          "slug": "mushroom-stuffed-chicken-breast-your-new-weeknight-favorite",
+          "title": "Mushroom Stuffed Chicken Breast Your New Weeknight Favorite",
+          "url": "https://newdecr.com/mushroom-stuffed-chicken-breast-your-new-weeknight-favorite/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-04-20T20:04:16+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "whip-up-this-restaurant-style-hot-honey-ranch-sauce-at-home",
+          "title": "Whip Up This Restaurant Style Hot Honey Ranch Sauce at Home",
+          "url": "https://newdecr.com/whip-up-this-restaurant-style-hot-honey-ranch-sauce-at-home/",
+          "last_pinned_date": "2026-11-27",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-20T20:01:24+00:00",
+          "days_since_pinned": 15
+        },
+        {
+          "slug": "homemade-cornbread-is-it-really-better-than-store-bought",
+          "title": "Homemade Cornbread Is It Really Better Than Store Bought",
+          "url": "https://newdecr.com/homemade-cornbread-is-it-really-better-than-store-bought/",
+          "last_pinned_date": "2026-11-28",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-10-19T06:02:59+00:00",
+          "days_since_pinned": 14
+        },
+        {
+          "slug": "homemade-gulab-jamun-your-guide-of-sweet-perfection-of-indian-culture",
+          "title": "Homemade Gulab Jamun Your Guide of Sweet Perfection of Indian Culture",
+          "url": "https://newdecr.com/homemade-gulab-jamun-your-guide-of-sweet-perfection-of-indian-culture/",
+          "last_pinned_date": "2026-12-05",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-04T04:55:07+00:00",
+          "days_since_pinned": 7
+        },
+        {
+          "slug": "air-fryer-crispy-mini-blooming-onions",
+          "title": "Air Fryer Crispy Mini Blooming Onions",
+          "url": "https://newdecr.com/air-fryer-crispy-mini-blooming-onions/",
+          "last_pinned_date": "2026-12-05",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-20T20:01:48+00:00",
+          "days_since_pinned": 7
+        },
+        {
+          "slug": "how-to-make-the-perfect-corndog-crispy-golden-and-totally-delicious",
+          "title": "Corndog Crispy Golden and Totally Delicious",
+          "url": "https://newdecr.com/how-to-make-the-perfect-corndog-crispy-golden-and-totally-delicious/",
+          "last_pinned_date": "2026-12-02",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-20T19:56:57+00:00",
+          "days_since_pinned": 10
+        }
+      ],
+      "itemStatuses": {
+        "lets-make-delicious-homemade-eggnog-that-youll-crave-again": "pending",
+        "cajun-hot-honey-shrimp-better-than-storebought-so-easy": "pending",
+        "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding": "pending",
+        "5-ingredient-sausage-cheddar-stuffed-mushrooms-dinner-made-easy": "pending",
+        "fresh-mango-crepe-rolls-smooth-and-buttery-dessert": "pending",
+        "rustic-homemade-irish-soda-bread-an-effortless-classic": "pending",
+        "surely-better-than-takeout-crispy-juicy-homemade-chicken-nuggets": "pending",
+        "bakery-quality-fish-and-chips-crispy-perfection-at-home": "pending",
+        "christmas-sugar-cookies-your-family-will-adore": "pending",
+        "mushroom-stuffed-chicken-breast-your-new-weeknight-favorite": "pending",
+        "whip-up-this-restaurant-style-hot-honey-ranch-sauce-at-home": "pending",
+        "homemade-cornbread-is-it-really-better-than-store-bought": "pending",
+        "homemade-gulab-jamun-your-guide-of-sweet-perfection-of-indian-culture": "pending",
+        "air-fryer-crispy-mini-blooming-onions": "pending",
+        "how-to-make-the-perfect-corndog-crispy-golden-and-totally-delicious": "pending"
+      },
+      "cardMessageIds": {
+        "lets-make-delicious-homemade-eggnog-that-youll-crave-again": 2259,
+        "cajun-hot-honey-shrimp-better-than-storebought-so-easy": 2260,
+        "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding": 2261,
+        "5-ingredient-sausage-cheddar-stuffed-mushrooms-dinner-made-easy": 2262,
+        "fresh-mango-crepe-rolls-smooth-and-buttery-dessert": 2263,
+        "rustic-homemade-irish-soda-bread-an-effortless-classic": 2264,
+        "surely-better-than-takeout-crispy-juicy-homemade-chicken-nuggets": 2265,
+        "bakery-quality-fish-and-chips-crispy-perfection-at-home": 2266,
+        "christmas-sugar-cookies-your-family-will-adore": 2267,
+        "mushroom-stuffed-chicken-breast-your-new-weeknight-favorite": 2268,
+        "whip-up-this-restaurant-style-hot-honey-ranch-sauce-at-home": 2269,
+        "homemade-cornbread-is-it-really-better-than-store-bought": 2270,
+        "homemade-gulab-jamun-your-guide-of-sweet-perfection-of-indian-culture": 2271,
+        "air-fryer-crispy-mini-blooming-onions": 2272,
+        "how-to-make-the-perfect-corndog-crispy-golden-and-totally-delicious": 2273
+      },
+      "thinPoolWarning": false,
+      "eligiblePoolSize": 103
     }
   },
   "daily_selections": {
@@ -5306,6 +5510,23 @@
       "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding",
       "sweet-and-spicy-jalapeno-raspberry-chicken-your-new-favorite-weeknight-meal",
       "shamrock-cupcakes-the-trick-to-perfectly-smooth-green-frosting"
+    ],
+    "2026-12-12": [
+      "lets-make-delicious-homemade-eggnog-that-youll-crave-again",
+      "cajun-hot-honey-shrimp-better-than-storebought-so-easy",
+      "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding",
+      "5-ingredient-sausage-cheddar-stuffed-mushrooms-dinner-made-easy",
+      "fresh-mango-crepe-rolls-smooth-and-buttery-dessert",
+      "rustic-homemade-irish-soda-bread-an-effortless-classic",
+      "surely-better-than-takeout-crispy-juicy-homemade-chicken-nuggets",
+      "bakery-quality-fish-and-chips-crispy-perfection-at-home",
+      "christmas-sugar-cookies-your-family-will-adore",
+      "mushroom-stuffed-chicken-breast-your-new-weeknight-favorite",
+      "whip-up-this-restaurant-style-hot-honey-ranch-sauce-at-home",
+      "homemade-cornbread-is-it-really-better-than-store-bought",
+      "homemade-gulab-jamun-your-guide-of-sweet-perfection-of-indian-culture",
+      "air-fryer-crispy-mini-blooming-onions",
+      "how-to-make-the-perfect-corndog-crispy-golden-and-totally-delicious"
     ]
   }
 }
