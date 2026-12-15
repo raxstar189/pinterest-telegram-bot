@@ -5647,6 +5647,208 @@
       },
       "thinPoolWarning": false,
       "eligiblePoolSize": 128
+    },
+    "2026-12-15": {
+      "date": "2026-12-15",
+      "recipes": [
+        {
+          "slug": "the-unbelievably-delicious-homemade-granola-bars-youll-crave",
+          "title": "The Unbelievably Delicious Homemade Granola Bars Youll Crave",
+          "url": "https://newdecr.com/the-unbelievably-delicious-homemade-granola-bars-youll-crave/",
+          "last_pinned_date": "2026-12-01",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-31T15:59:39+00:00",
+          "days_since_pinned": 14
+        },
+        {
+          "slug": "stress-free-cream-roll-recipe-delightfully-crispy-sweet",
+          "title": "Stress Free Cream Roll Recipe Delightfully Crispy Sweet",
+          "url": "https://newdecr.com/stress-free-cream-roll-recipe-delightfully-crispy-sweet/",
+          "last_pinned_date": "2026-12-05",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-10-02T14:59:52+00:00",
+          "days_since_pinned": 10
+        },
+        {
+          "slug": "nutella-cookies-pie-my-childrens-new-fav",
+          "title": "Nutella Cookies Pie My Childrens New Fav",
+          "url": "https://newdecr.com/nutella-cookies-pie-my-childrens-new-fav/",
+          "last_pinned_date": "2026-11-26",
+          "times_pinned": 2,
+          "is_new": false,
+          "days_since_pinned": 19
+        },
+        {
+          "slug": "bistro-style-comfort-at-home-rich-baileys-cheesecake",
+          "title": "Bistro Style Comfort at Home Rich Baileys Cheesecake",
+          "url": "https://newdecr.com/bistro-style-comfort-at-home-rich-baileys-cheesecake/",
+          "last_pinned_date": "2026-11-30",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-27",
+          "is_new": false,
+          "lastmod": "2026-11-26T17:37:07+00:00",
+          "days_since_pinned": 15
+        },
+        {
+          "slug": "coconut-chia-pudding-easiest-creamiest-breakfast-ever",
+          "title": "Coconut Chia Pudding Easiest Creamiest Breakfast Ever",
+          "url": "https://newdecr.com/coconut-chia-pudding-easiest-creamiest-breakfast-ever/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-08-26T05:30:26+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "the-best-vegan-pumpkin-spice-cake-youll-ever-bake",
+          "title": "The Best Vegan Pumpkin Spice Cake Youll Ever Bake",
+          "url": "https://newdecr.com/the-best-vegan-pumpkin-spice-cake-youll-ever-bake/",
+          "last_pinned_date": "2026-12-07",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-21T07:23:25+00:00",
+          "days_since_pinned": 8
+        },
+        {
+          "slug": "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish",
+          "title": "Crispy Garlic Parmesan Sweet Potato One of the Easiest Side Dish",
+          "url": "https://newdecr.com/crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-08-17T18:13:31+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "5-ingredient-sausage-cheddar-stuffed-mushrooms-dinner-made-easy",
+          "title": "5 Ingredient Sausage Cheddar Stuffed Mushrooms Dinner Made Easy",
+          "url": "https://newdecr.com/5-ingredient-sausage-cheddar-stuffed-mushrooms-dinner-made-easy/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-10-31T06:01:35+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "rustic-homemade-irish-soda-bread-an-effortless-classic",
+          "title": "Rustic Homemade Irish Soda Bread an Effortless Classic",
+          "url": "https://newdecr.com/rustic-homemade-irish-soda-bread-an-effortless-classic/",
+          "last_pinned_date": "2026-12-05",
+          "times_pinned": 1,
+          "first_seen_date": "2026-12-05",
+          "is_new": false,
+          "lastmod": "2026-12-04T08:30:41+00:00",
+          "days_since_pinned": 10
+        },
+        {
+          "slug": "whip-up-this-restaurant-style-hot-honey-ranch-sauce-at-home",
+          "title": "Whip Up This Restaurant Style Hot Honey Ranch Sauce at Home",
+          "url": "https://newdecr.com/whip-up-this-restaurant-style-hot-honey-ranch-sauce-at-home/",
+          "last_pinned_date": "2026-11-27",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-20T20:01:24+00:00",
+          "days_since_pinned": 18
+        },
+        {
+          "slug": "hearty-italian-meatball-soup-my-cherished-comfort-dish",
+          "title": "Hearty Italian Meatball Soup My Cherished Comfort Dish",
+          "url": "https://newdecr.com/hearty-italian-meatball-soup-my-cherished-comfort-dish/",
+          "last_pinned_date": "2026-11-30",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-27T16:47:38+00:00",
+          "days_since_pinned": 15
+        },
+        {
+          "slug": "old-fashioned-comfort-classic-spaghetti-meatballs",
+          "title": "Old Fashioned Comfort Classic Spaghetti Meatballs",
+          "url": "https://newdecr.com/old-fashioned-comfort-classic-spaghetti-meatballs/",
+          "last_pinned_date": "2026-12-06",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-11-22T18:45:45+00:00",
+          "days_since_pinned": 9
+        },
+        {
+          "slug": "spooky-witch-finger-cookies-a-family-sunday-dinner-treat",
+          "title": "Spooky Witch Finger Cookies a Family Sunday Dinner Treat",
+          "url": "https://newdecr.com/spooky-witch-finger-cookies-a-family-sunday-dinner-treat/",
+          "last_pinned_date": "2026-11-26",
+          "times_pinned": 1,
+          "is_new": false,
+          "days_since_pinned": 19
+        },
+        {
+          "slug": "the-1-tweak-that-makes-your-sugar-cookies-truly-out-of-this-world",
+          "title": "The 1 Tweak That Makes Your Sugar Cookies Truly Out of This World",
+          "url": "https://newdecr.com/the-1-tweak-that-makes-your-sugar-cookies-truly-out-of-this-world/",
+          "last_pinned_date": "2026-12-02",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-11-08T07:23:43+00:00",
+          "days_since_pinned": 13
+        },
+        {
+          "slug": "air-fried-alfredo-chicken-pasta-your-new-weeknight-obsession",
+          "title": "Air Fried Alfredo Chicken Pasta Your New Weeknight Obsession",
+          "url": "https://newdecr.com/air-fried-alfredo-chicken-pasta-your-new-weeknight-obsession/",
+          "last_pinned_date": "2026-12-02",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-02T17:03:19+00:00",
+          "days_since_pinned": 13
+        }
+      ],
+      "itemStatuses": {
+        "the-unbelievably-delicious-homemade-granola-bars-youll-crave": "pending",
+        "stress-free-cream-roll-recipe-delightfully-crispy-sweet": "pending",
+        "nutella-cookies-pie-my-childrens-new-fav": "pending",
+        "bistro-style-comfort-at-home-rich-baileys-cheesecake": "pending",
+        "coconut-chia-pudding-easiest-creamiest-breakfast-ever": "pending",
+        "the-best-vegan-pumpkin-spice-cake-youll-ever-bake": "pending",
+        "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish": "pending",
+        "5-ingredient-sausage-cheddar-stuffed-mushrooms-dinner-made-easy": "pending",
+        "rustic-homemade-irish-soda-bread-an-effortless-classic": "pending",
+        "whip-up-this-restaurant-style-hot-honey-ranch-sauce-at-home": "pending",
+        "hearty-italian-meatball-soup-my-cherished-comfort-dish": "pending",
+        "old-fashioned-comfort-classic-spaghetti-meatballs": "pending",
+        "spooky-witch-finger-cookies-a-family-sunday-dinner-treat": "pending",
+        "the-1-tweak-that-makes-your-sugar-cookies-truly-out-of-this-world": "pending",
+        "air-fried-alfredo-chicken-pasta-your-new-weeknight-obsession": "pending"
+      },
+      "cardMessageIds": {
+        "the-unbelievably-delicious-homemade-granola-bars-youll-crave": 2307,
+        "stress-free-cream-roll-recipe-delightfully-crispy-sweet": 2308,
+        "nutella-cookies-pie-my-childrens-new-fav": 2309,
+        "bistro-style-comfort-at-home-rich-baileys-cheesecake": 2310,
+        "coconut-chia-pudding-easiest-creamiest-breakfast-ever": 2311,
+        "the-best-vegan-pumpkin-spice-cake-youll-ever-bake": 2312,
+        "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish": 2313,
+        "5-ingredient-sausage-cheddar-stuffed-mushrooms-dinner-made-easy": 2314,
+        "rustic-homemade-irish-soda-bread-an-effortless-classic": 2315,
+        "whip-up-this-restaurant-style-hot-honey-ranch-sauce-at-home": 2316,
+        "hearty-italian-meatball-soup-my-cherished-comfort-dish": 2317,
+        "old-fashioned-comfort-classic-spaghetti-meatballs": 2318,
+        "spooky-witch-finger-cookies-a-family-sunday-dinner-treat": 2319,
+        "the-1-tweak-that-makes-your-sugar-cookies-truly-out-of-this-world": 2320,
+        "air-fried-alfredo-chicken-pasta-your-new-weeknight-obsession": 2321
+      },
+      "thinPoolWarning": false,
+      "eligiblePoolSize": 140
     }
   },
   "daily_selections": {
@@ -5971,6 +6173,23 @@
       "key-lime-pound-cake-your-new-zesty-obsession",
       "bacon-mushroom-pasta-easy-dinner-recipe",
       "pumpkin-tres-leches-cake-effortless-dessert-magic"
+    ],
+    "2026-12-15": [
+      "the-unbelievably-delicious-homemade-granola-bars-youll-crave",
+      "stress-free-cream-roll-recipe-delightfully-crispy-sweet",
+      "nutella-cookies-pie-my-childrens-new-fav",
+      "bistro-style-comfort-at-home-rich-baileys-cheesecake",
+      "coconut-chia-pudding-easiest-creamiest-breakfast-ever",
+      "the-best-vegan-pumpkin-spice-cake-youll-ever-bake",
+      "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish",
+      "5-ingredient-sausage-cheddar-stuffed-mushrooms-dinner-made-easy",
+      "rustic-homemade-irish-soda-bread-an-effortless-classic",
+      "whip-up-this-restaurant-style-hot-honey-ranch-sauce-at-home",
+      "hearty-italian-meatball-soup-my-cherished-comfort-dish",
+      "old-fashioned-comfort-classic-spaghetti-meatballs",
+      "spooky-witch-finger-cookies-a-family-sunday-dinner-treat",
+      "the-1-tweak-that-makes-your-sugar-cookies-truly-out-of-this-world",
+      "air-fried-alfredo-chicken-pasta-your-new-weeknight-obsession"
     ]
   }
 }
