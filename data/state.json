@@ -162,7 +162,8 @@
     "https://newdecr.com/easy-shamrock-sugar-cookies-a-sweet-weeknight-treat/",
     "https://newdecr.com/no-complex-steps-straightforward-gingerbread-cheesecake/",
     "https://newdecr.com/back-to-basics-flawless-southern-buttermilk-fried-chicken/",
-    "https://newdecr.com/hearty-guinness-beef-stew-7-simple-steps-for-rich-flavor/"
+    "https://newdecr.com/hearty-guinness-beef-stew-7-simple-steps-for-rich-flavor/",
+    "https://newdecr.com/chocolate-covered-strawberries-valentines-day/"
   ],
   "recipes": {
     "spooky-witch-finger-cookies-a-family-sunday-dinner-treat": {
@@ -1806,6 +1807,16 @@
       "first_seen_date": "2026-12-06",
       "is_new": false,
       "lastmod": "2026-12-05T17:59:21+00:00"
+    },
+    "chocolate-covered-strawberries-valentines-day": {
+      "slug": "chocolate-covered-strawberries-valentines-day",
+      "title": "Chocolate Covered Strawberries Valentines Day",
+      "url": "https://newdecr.com/chocolate-covered-strawberries-valentines-day/",
+      "last_pinned_date": null,
+      "times_pinned": 0,
+      "first_seen_date": "2026-12-18",
+      "is_new": true,
+      "lastmod": "2026-12-17T16:06:40+00:00"
     }
   },
   "pending_messages": {
@@ -6255,6 +6266,212 @@
       },
       "thinPoolWarning": false,
       "eligiblePoolSize": 119
+    },
+    "2026-12-18": {
+      "date": "2026-12-18",
+      "recipes": [
+        {
+          "slug": "my-go-to-one-pan-garlic-steak-tortellini-seriously-easy-dinner-done-right",
+          "title": "My Go to One Pan Garlic Steak Tortellini Seriously Easy Dinner Done Right",
+          "url": "https://newdecr.com/my-go-to-one-pan-garlic-steak-tortellini-seriously-easy-dinner-done-right/",
+          "last_pinned_date": "2026-12-05",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-09T10:34:08+00:00",
+          "days_since_pinned": 13
+        },
+        {
+          "slug": "chocolate-covered-strawberries-valentines-day",
+          "title": "Chocolate Covered Strawberries Valentines Day",
+          "url": "https://newdecr.com/chocolate-covered-strawberries-valentines-day/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-12-18",
+          "is_new": true,
+          "lastmod": "2026-12-17T16:06:40+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "creamy-smothered-chicken-and-rice-your-new-favorite-weeknight-meal",
+          "title": "Creamy Smothered Chicken and Rice Weeknight Meal",
+          "url": "https://newdecr.com/creamy-smothered-chicken-and-rice-your-new-favorite-weeknight-meal/",
+          "last_pinned_date": "2026-12-06",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-20T19:51:11+00:00",
+          "days_since_pinned": 12
+        },
+        {
+          "slug": "mushroom-stuffed-chicken-breast-your-new-weeknight-favorite",
+          "title": "Mushroom Stuffed Chicken Breast Your New Weeknight Favorite",
+          "url": "https://newdecr.com/mushroom-stuffed-chicken-breast-your-new-weeknight-favorite/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-04-20T20:04:16+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "vegetable-egg-drop-soup-your-quick-cozy-comfort-fix",
+          "title": "Vegetable Egg Drop Soup Your Quick Cozy Comfort Fix",
+          "url": "https://newdecr.com/vegetable-egg-drop-soup-your-quick-cozy-comfort-fix/",
+          "last_pinned_date": "2026-12-11",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-20T19:55:08+00:00",
+          "days_since_pinned": 7
+        },
+        {
+          "slug": "cinnamon-roll-apple-lasagna-the-upgraded-cinnamon-roll",
+          "title": "Cinnamon Roll Apple Lasagna the Upgraded Cinnamon Roll",
+          "url": "https://newdecr.com/cinnamon-roll-apple-lasagna-the-upgraded-cinnamon-roll/",
+          "last_pinned_date": "2026-12-06",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-26T05:08:08+00:00",
+          "days_since_pinned": 12
+        },
+        {
+          "slug": "unforgettably-flavorful-gluten-free-pumpkin-muffins",
+          "title": "Unforgettably Flavorful Gluten Free Pumpkin Muffins",
+          "url": "https://newdecr.com/unforgettably-flavorful-gluten-free-pumpkin-muffins/",
+          "last_pinned_date": "2026-12-05",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-10-02T06:37:56+00:00",
+          "days_since_pinned": 13
+        },
+        {
+          "slug": "shamrock-cupcakes-the-trick-to-perfectly-smooth-green-frosting",
+          "title": "Shamrock Cupcakes the Trick to Perfectly Smooth Green Frosting",
+          "url": "https://newdecr.com/shamrock-cupcakes-the-trick-to-perfectly-smooth-green-frosting/",
+          "last_pinned_date": "2026-12-11",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-27",
+          "is_new": false,
+          "lastmod": "2026-11-26T13:21:51+00:00",
+          "days_since_pinned": 7
+        },
+        {
+          "slug": "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding",
+          "title": "Escape to the Tropics with This Easy Pina Colada Chia Pudding",
+          "url": "https://newdecr.com/escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-08-27T16:19:22+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "hot-honey-shrimp-your-new-weeknight-obsession",
+          "title": "Hot Honey Shrimp Your New Weeknight Obsession",
+          "url": "https://newdecr.com/hot-honey-shrimp-your-new-weeknight-obsession/",
+          "last_pinned_date": "2026-11-28",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-20T20:00:08+00:00",
+          "days_since_pinned": 20
+        },
+        {
+          "slug": "perfecting-homemade-traditional-english-trifle-layers",
+          "title": "Perfecting Homemade Traditional English Trifle Layers",
+          "url": "https://newdecr.com/perfecting-homemade-traditional-english-trifle-layers/",
+          "last_pinned_date": "2026-11-27",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-11-08T07:37:56+00:00",
+          "days_since_pinned": 21
+        },
+        {
+          "slug": "cowboy-butter-tortellini-nice-steak-bites-your-new-weeknight-hero",
+          "title": "Cowboy Butter Tortellini Nice Steak Bites Your New Weeknight Hero",
+          "url": "https://newdecr.com/cowboy-butter-tortellini-nice-steak-bites-your-new-weeknight-hero/",
+          "last_pinned_date": "2026-12-06",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-20T19:59:39+00:00",
+          "days_since_pinned": 12
+        },
+        {
+          "slug": "sweet-tangy-garlic-herb-roasted-turkey-delight",
+          "title": "Sweet Tangy Garlic Herb Roasted Turkey Delight",
+          "url": "https://newdecr.com/sweet-tangy-garlic-herb-roasted-turkey-delight/",
+          "last_pinned_date": "2026-12-06",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-01T09:12:46+00:00",
+          "days_since_pinned": 12
+        },
+        {
+          "slug": "caramel-apple-perfection-season-favorite",
+          "title": "Caramel Apple Perfection Season Favorite",
+          "url": "https://newdecr.com/caramel-apple-perfection-season-favorite/",
+          "last_pinned_date": "2026-12-09",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-23T06:31:08+00:00",
+          "days_since_pinned": 9
+        },
+        {
+          "slug": "beat-the-heat-with-refreshing-blue-raspberry-lemonade",
+          "title": "Beat the Heat with Refreshing Blue Raspberry Lemonade",
+          "url": "https://newdecr.com/beat-the-heat-with-refreshing-blue-raspberry-lemonade/",
+          "last_pinned_date": "2026-12-01",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-20T19:56:28+00:00",
+          "days_since_pinned": 17
+        }
+      ],
+      "itemStatuses": {
+        "my-go-to-one-pan-garlic-steak-tortellini-seriously-easy-dinner-done-right": "pending",
+        "chocolate-covered-strawberries-valentines-day": "pending",
+        "creamy-smothered-chicken-and-rice-your-new-favorite-weeknight-meal": "pending",
+        "mushroom-stuffed-chicken-breast-your-new-weeknight-favorite": "pending",
+        "vegetable-egg-drop-soup-your-quick-cozy-comfort-fix": "pending",
+        "cinnamon-roll-apple-lasagna-the-upgraded-cinnamon-roll": "pending",
+        "unforgettably-flavorful-gluten-free-pumpkin-muffins": "pending",
+        "shamrock-cupcakes-the-trick-to-perfectly-smooth-green-frosting": "pending",
+        "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding": "pending",
+        "hot-honey-shrimp-your-new-weeknight-obsession": "pending",
+        "perfecting-homemade-traditional-english-trifle-layers": "pending",
+        "cowboy-butter-tortellini-nice-steak-bites-your-new-weeknight-hero": "pending",
+        "sweet-tangy-garlic-herb-roasted-turkey-delight": "pending",
+        "caramel-apple-perfection-season-favorite": "pending",
+        "beat-the-heat-with-refreshing-blue-raspberry-lemonade": "pending"
+      },
+      "cardMessageIds": {
+        "my-go-to-one-pan-garlic-steak-tortellini-seriously-easy-dinner-done-right": 2355,
+        "chocolate-covered-strawberries-valentines-day": 2356,
+        "creamy-smothered-chicken-and-rice-your-new-favorite-weeknight-meal": 2357,
+        "mushroom-stuffed-chicken-breast-your-new-weeknight-favorite": 2358,
+        "vegetable-egg-drop-soup-your-quick-cozy-comfort-fix": 2359,
+        "cinnamon-roll-apple-lasagna-the-upgraded-cinnamon-roll": 2360,
+        "unforgettably-flavorful-gluten-free-pumpkin-muffins": 2361,
+        "shamrock-cupcakes-the-trick-to-perfectly-smooth-green-frosting": 2362,
+        "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding": 2363,
+        "hot-honey-shrimp-your-new-weeknight-obsession": 2364,
+        "perfecting-homemade-traditional-english-trifle-layers": 2365,
+        "cowboy-butter-tortellini-nice-steak-bites-your-new-weeknight-hero": 2366,
+        "sweet-tangy-garlic-herb-roasted-turkey-delight": 2367,
+        "caramel-apple-perfection-season-favorite": 2368,
+        "beat-the-heat-with-refreshing-blue-raspberry-lemonade": 2369
+      },
+      "thinPoolWarning": false,
+      "eligiblePoolSize": 120
     }
   },
   "daily_selections": {
@@ -6630,6 +6847,23 @@
       "fudgy-brown-butter-brownies-explosion-of-flavor",
       "delicious-wholesome-pumpkin-spice-latte-your-home-brew",
       "your-new-favorite-blueberry-cream-cheese-muffin-cake"
+    ],
+    "2026-12-18": [
+      "my-go-to-one-pan-garlic-steak-tortellini-seriously-easy-dinner-done-right",
+      "chocolate-covered-strawberries-valentines-day",
+      "creamy-smothered-chicken-and-rice-your-new-favorite-weeknight-meal",
+      "mushroom-stuffed-chicken-breast-your-new-weeknight-favorite",
+      "vegetable-egg-drop-soup-your-quick-cozy-comfort-fix",
+      "cinnamon-roll-apple-lasagna-the-upgraded-cinnamon-roll",
+      "unforgettably-flavorful-gluten-free-pumpkin-muffins",
+      "shamrock-cupcakes-the-trick-to-perfectly-smooth-green-frosting",
+      "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding",
+      "hot-honey-shrimp-your-new-weeknight-obsession",
+      "perfecting-homemade-traditional-english-trifle-layers",
+      "cowboy-butter-tortellini-nice-steak-bites-your-new-weeknight-hero",
+      "sweet-tangy-garlic-herb-roasted-turkey-delight",
+      "caramel-apple-perfection-season-favorite",
+      "beat-the-heat-with-refreshing-blue-raspberry-lemonade"
     ]
   }
 }
