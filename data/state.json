@@ -163,7 +163,9 @@
     "https://newdecr.com/no-complex-steps-straightforward-gingerbread-cheesecake/",
     "https://newdecr.com/back-to-basics-flawless-southern-buttermilk-fried-chicken/",
     "https://newdecr.com/hearty-guinness-beef-stew-7-simple-steps-for-rich-flavor/",
-    "https://newdecr.com/chocolate-covered-strawberries-valentines-day/"
+    "https://newdecr.com/chocolate-covered-strawberries-valentines-day/",
+    "https://newdecr.com/red-velvet-cheesecake-bars-valentines-day/",
+    "https://newdecr.com/heart-shaped-sugar-cookies-royal-icing-valentines-day/"
   ],
   "recipes": {
     "spooky-witch-finger-cookies-a-family-sunday-dinner-treat": {
@@ -1817,6 +1819,26 @@
       "first_seen_date": "2026-12-18",
       "is_new": true,
       "lastmod": "2026-12-17T16:06:40+00:00"
+    },
+    "red-velvet-cheesecake-bars-valentines-day": {
+      "slug": "red-velvet-cheesecake-bars-valentines-day",
+      "title": "Red Velvet Cheesecake Bars Valentines Day",
+      "url": "https://newdecr.com/red-velvet-cheesecake-bars-valentines-day/",
+      "last_pinned_date": null,
+      "times_pinned": 0,
+      "first_seen_date": "2026-12-19",
+      "is_new": true,
+      "lastmod": "2026-12-18T04:28:37+00:00"
+    },
+    "heart-shaped-sugar-cookies-royal-icing-valentines-day": {
+      "slug": "heart-shaped-sugar-cookies-royal-icing-valentines-day",
+      "title": "Heart Shaped Sugar Cookies Royal Icing Valentines Day",
+      "url": "https://newdecr.com/heart-shaped-sugar-cookies-royal-icing-valentines-day/",
+      "last_pinned_date": null,
+      "times_pinned": 0,
+      "first_seen_date": "2026-12-19",
+      "is_new": true,
+      "lastmod": "2026-12-18T13:19:17+00:00"
     }
   },
   "pending_messages": {
@@ -6472,6 +6494,212 @@
       },
       "thinPoolWarning": false,
       "eligiblePoolSize": 120
+    },
+    "2026-12-19": {
+      "date": "2026-12-19",
+      "recipes": [
+        {
+          "slug": "seriously-good-garlic-cheese-bread-breakfast-done-right",
+          "title": "Garlic Cheese Bread Breakfast Done Right",
+          "url": "https://newdecr.com/seriously-good-garlic-cheese-bread-breakfast-done-right/",
+          "last_pinned_date": "2026-12-05",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-20T19:56:41+00:00",
+          "days_since_pinned": 14
+        },
+        {
+          "slug": "red-velvet-cheesecake-bars-valentines-day",
+          "title": "Red Velvet Cheesecake Bars Valentines Day",
+          "url": "https://newdecr.com/red-velvet-cheesecake-bars-valentines-day/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-12-19",
+          "is_new": true,
+          "lastmod": "2026-12-18T04:28:37+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "light-zesty-completely-satisfying-crab-balls",
+          "title": "Light Zesty Completely Satisfying Crab Balls",
+          "url": "https://newdecr.com/light-zesty-completely-satisfying-crab-balls/",
+          "last_pinned_date": "2026-11-30",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-04T04:00:32+00:00",
+          "days_since_pinned": 19
+        },
+        {
+          "slug": "hearty-guinness-beef-stew-7-simple-steps-for-rich-flavor",
+          "title": "Hearty Guinness Beef Stew 7 Simple Steps for Rich Flavor",
+          "url": "https://newdecr.com/hearty-guinness-beef-stew-7-simple-steps-for-rich-flavor/",
+          "last_pinned_date": "2026-12-10",
+          "times_pinned": 1,
+          "first_seen_date": "2026-12-06",
+          "is_new": false,
+          "lastmod": "2026-12-05T17:59:21+00:00",
+          "days_since_pinned": 9
+        },
+        {
+          "slug": "comforting-pumpkin-shepherds-pie-comforting-fall-meal",
+          "title": "Comforting Pumpkin Shepherds Pie Comforting Fall Meal",
+          "url": "https://newdecr.com/comforting-pumpkin-shepherds-pie-comforting-fall-meal/",
+          "last_pinned_date": "2026-12-04",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-22T17:28:40+00:00",
+          "days_since_pinned": 15
+        },
+        {
+          "slug": "your-hunt-for-the-ultimate-crispy-cast-iron-skillet-pizza-ends-here",
+          "title": "Your Hunt for Crispy Cast Iron Skillet Pizza Ends Here",
+          "url": "https://newdecr.com/your-hunt-for-the-ultimate-crispy-cast-iron-skillet-pizza-ends-here/",
+          "last_pinned_date": "2026-12-02",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-09T10:16:30+00:00",
+          "days_since_pinned": 17
+        },
+        {
+          "slug": "budget-friendly-mummy-jalapeno-poppers-50-taste-5-cost",
+          "title": "Budget Friendly Mummy Jalapeno Poppers 50 Taste 5 Cost",
+          "url": "https://newdecr.com/budget-friendly-mummy-jalapeno-poppers-50-taste-5-cost/",
+          "last_pinned_date": "2026-12-04",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-01T09:42:03+00:00",
+          "days_since_pinned": 15
+        },
+        {
+          "slug": "tropical-mango-mousse-your-foolproof-guide-to-perfect-dessert",
+          "title": "Tropical Mango Mousse Your Foolproof Guide to Perfect Dessert",
+          "url": "https://newdecr.com/tropical-mango-mousse-your-foolproof-guide-to-perfect-dessert/",
+          "last_pinned_date": "2026-11-30",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-03T16:39:00+00:00",
+          "days_since_pinned": 19
+        },
+        {
+          "slug": "vegetable-egg-drop-soup-your-quick-cozy-comfort-fix",
+          "title": "Vegetable Egg Drop Soup Your Quick Cozy Comfort Fix",
+          "url": "https://newdecr.com/vegetable-egg-drop-soup-your-quick-cozy-comfort-fix/",
+          "last_pinned_date": "2026-12-11",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-20T19:55:08+00:00",
+          "days_since_pinned": 8
+        },
+        {
+          "slug": "shareable-irresistible-crab-rangoon-rolls-recipe",
+          "title": "Shareable Irresistible Crab Rangoon Rolls Recipe",
+          "url": "https://newdecr.com/shareable-irresistible-crab-rangoon-rolls-recipe/",
+          "last_pinned_date": "2026-12-08",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-14T18:47:45+00:00",
+          "days_since_pinned": 11
+        },
+        {
+          "slug": "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish",
+          "title": "Crispy Garlic Parmesan Sweet Potato One of the Easiest Side Dish",
+          "url": "https://newdecr.com/crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-08-17T18:13:31+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "fudgy-brown-butter-brownies-explosion-of-flavor",
+          "title": "Fudgy Brown Butter Brownies Explosion of Flavor",
+          "url": "https://newdecr.com/fudgy-brown-butter-brownies-explosion-of-flavor/",
+          "last_pinned_date": "2026-12-04",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-20T18:47:42+00:00",
+          "days_since_pinned": 15
+        },
+        {
+          "slug": "lets-try-this-easiest-caramel-pudding-silky-smooth-perfection",
+          "title": "Lets Try This Easiest Caramel Pudding Silky Smooth Perfection",
+          "url": "https://newdecr.com/lets-try-this-easiest-caramel-pudding-silky-smooth-perfection/",
+          "last_pinned_date": "2026-12-07",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-07-16T16:11:25+00:00",
+          "days_since_pinned": 12
+        },
+        {
+          "slug": "sweet-and-spicy-jalapeno-raspberry-chicken-your-new-favorite-weeknight-meal",
+          "title": "Sweet and Spicy Jalapeno Raspberry Chicken Weeknight Meal",
+          "url": "https://newdecr.com/sweet-and-spicy-jalapeno-raspberry-chicken-your-new-favorite-weeknight-meal/",
+          "last_pinned_date": "2026-12-11",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-08T19:04:49+00:00",
+          "days_since_pinned": 8
+        },
+        {
+          "slug": "chocolate-covered-strawberries-valentines-day",
+          "title": "Chocolate Covered Strawberries Valentines Day",
+          "url": "https://newdecr.com/chocolate-covered-strawberries-valentines-day/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-12-18",
+          "is_new": true,
+          "lastmod": "2026-12-17T16:06:40+00:00",
+          "days_since_pinned": null
+        }
+      ],
+      "itemStatuses": {
+        "seriously-good-garlic-cheese-bread-breakfast-done-right": "pending",
+        "red-velvet-cheesecake-bars-valentines-day": "pending",
+        "light-zesty-completely-satisfying-crab-balls": "pending",
+        "hearty-guinness-beef-stew-7-simple-steps-for-rich-flavor": "pending",
+        "comforting-pumpkin-shepherds-pie-comforting-fall-meal": "pending",
+        "your-hunt-for-the-ultimate-crispy-cast-iron-skillet-pizza-ends-here": "pending",
+        "budget-friendly-mummy-jalapeno-poppers-50-taste-5-cost": "pending",
+        "tropical-mango-mousse-your-foolproof-guide-to-perfect-dessert": "pending",
+        "vegetable-egg-drop-soup-your-quick-cozy-comfort-fix": "pending",
+        "shareable-irresistible-crab-rangoon-rolls-recipe": "pending",
+        "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish": "pending",
+        "fudgy-brown-butter-brownies-explosion-of-flavor": "pending",
+        "lets-try-this-easiest-caramel-pudding-silky-smooth-perfection": "pending",
+        "sweet-and-spicy-jalapeno-raspberry-chicken-your-new-favorite-weeknight-meal": "pending",
+        "chocolate-covered-strawberries-valentines-day": "pending"
+      },
+      "cardMessageIds": {
+        "seriously-good-garlic-cheese-bread-breakfast-done-right": 2371,
+        "red-velvet-cheesecake-bars-valentines-day": 2372,
+        "light-zesty-completely-satisfying-crab-balls": 2373,
+        "hearty-guinness-beef-stew-7-simple-steps-for-rich-flavor": 2374,
+        "comforting-pumpkin-shepherds-pie-comforting-fall-meal": 2375,
+        "your-hunt-for-the-ultimate-crispy-cast-iron-skillet-pizza-ends-here": 2376,
+        "budget-friendly-mummy-jalapeno-poppers-50-taste-5-cost": 2377,
+        "tropical-mango-mousse-your-foolproof-guide-to-perfect-dessert": 2378,
+        "vegetable-egg-drop-soup-your-quick-cozy-comfort-fix": 2379,
+        "shareable-irresistible-crab-rangoon-rolls-recipe": 2380,
+        "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish": 2381,
+        "fudgy-brown-butter-brownies-explosion-of-flavor": 2382,
+        "lets-try-this-easiest-caramel-pudding-silky-smooth-perfection": 2383,
+        "sweet-and-spicy-jalapeno-raspberry-chicken-your-new-favorite-weeknight-meal": 2384,
+        "chocolate-covered-strawberries-valentines-day": 2385
+      },
+      "thinPoolWarning": false,
+      "eligiblePoolSize": 122
     }
   },
   "daily_selections": {
@@ -6864,6 +7092,23 @@
       "sweet-tangy-garlic-herb-roasted-turkey-delight",
       "caramel-apple-perfection-season-favorite",
       "beat-the-heat-with-refreshing-blue-raspberry-lemonade"
+    ],
+    "2026-12-19": [
+      "seriously-good-garlic-cheese-bread-breakfast-done-right",
+      "red-velvet-cheesecake-bars-valentines-day",
+      "light-zesty-completely-satisfying-crab-balls",
+      "hearty-guinness-beef-stew-7-simple-steps-for-rich-flavor",
+      "comforting-pumpkin-shepherds-pie-comforting-fall-meal",
+      "your-hunt-for-the-ultimate-crispy-cast-iron-skillet-pizza-ends-here",
+      "budget-friendly-mummy-jalapeno-poppers-50-taste-5-cost",
+      "tropical-mango-mousse-your-foolproof-guide-to-perfect-dessert",
+      "vegetable-egg-drop-soup-your-quick-cozy-comfort-fix",
+      "shareable-irresistible-crab-rangoon-rolls-recipe",
+      "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish",
+      "fudgy-brown-butter-brownies-explosion-of-flavor",
+      "lets-try-this-easiest-caramel-pudding-silky-smooth-perfection",
+      "sweet-and-spicy-jalapeno-raspberry-chicken-your-new-favorite-weeknight-meal",
+      "chocolate-covered-strawberries-valentines-day"
     ]
   }
 }
