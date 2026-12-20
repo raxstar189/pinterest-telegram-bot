@@ -165,7 +165,8 @@
     "https://newdecr.com/hearty-guinness-beef-stew-7-simple-steps-for-rich-flavor/",
     "https://newdecr.com/chocolate-covered-strawberries-valentines-day/",
     "https://newdecr.com/red-velvet-cheesecake-bars-valentines-day/",
-    "https://newdecr.com/heart-shaped-sugar-cookies-royal-icing-valentines-day/"
+    "https://newdecr.com/heart-shaped-sugar-cookies-royal-icing-valentines-day/",
+    "https://newdecr.com/homemade-shamrock-shake-st-patricks-day/"
   ],
   "recipes": {
     "spooky-witch-finger-cookies-a-family-sunday-dinner-treat": {
@@ -1839,6 +1840,16 @@
       "first_seen_date": "2026-12-19",
       "is_new": true,
       "lastmod": "2026-12-18T13:19:17+00:00"
+    },
+    "homemade-shamrock-shake-st-patricks-day": {
+      "slug": "homemade-shamrock-shake-st-patricks-day",
+      "title": "Homemade Shamrock Shake St Patricks Day",
+      "url": "https://newdecr.com/homemade-shamrock-shake-st-patricks-day/",
+      "last_pinned_date": null,
+      "times_pinned": 0,
+      "first_seen_date": "2026-12-20",
+      "is_new": true,
+      "lastmod": "2026-12-19T09:26:37+00:00"
     }
   },
   "pending_messages": {
@@ -6700,6 +6711,208 @@
       },
       "thinPoolWarning": false,
       "eligiblePoolSize": 122
+    },
+    "2026-12-20": {
+      "date": "2026-12-20",
+      "recipes": [
+        {
+          "slug": "5-ingredient-black-eyed-pea-skillet-quick-comforting",
+          "title": "5 Ingredient Black Eyed Pea Skillet Quick Comforting",
+          "url": "https://newdecr.com/5-ingredient-black-eyed-pea-skillet-quick-comforting/",
+          "last_pinned_date": "2026-12-04",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-10-22T06:47:22+00:00",
+          "days_since_pinned": 16
+        },
+        {
+          "slug": "the-1-tweak-that-makes-your-sugar-cookies-truly-out-of-this-world",
+          "title": "The 1 Tweak That Makes Your Sugar Cookies Truly Out of This World",
+          "url": "https://newdecr.com/the-1-tweak-that-makes-your-sugar-cookies-truly-out-of-this-world/",
+          "last_pinned_date": "2026-12-02",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-11-08T07:23:43+00:00",
+          "days_since_pinned": 18
+        },
+        {
+          "slug": "mushroom-stuffed-chicken-breast-your-new-weeknight-favorite",
+          "title": "Mushroom Stuffed Chicken Breast Your New Weeknight Favorite",
+          "url": "https://newdecr.com/mushroom-stuffed-chicken-breast-your-new-weeknight-favorite/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-04-20T20:04:16+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "homemade-gulab-jamun-your-guide-of-sweet-perfection-of-indian-culture",
+          "title": "Homemade Gulab Jamun Your Guide of Sweet Perfection of Indian Culture",
+          "url": "https://newdecr.com/homemade-gulab-jamun-your-guide-of-sweet-perfection-of-indian-culture/",
+          "last_pinned_date": "2026-12-05",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-04T04:55:07+00:00",
+          "days_since_pinned": 15
+        },
+        {
+          "slug": "creamy-smothered-chicken-and-rice-your-new-favorite-weeknight-meal",
+          "title": "Creamy Smothered Chicken and Rice Weeknight Meal",
+          "url": "https://newdecr.com/creamy-smothered-chicken-and-rice-your-new-favorite-weeknight-meal/",
+          "last_pinned_date": "2026-12-06",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-20T19:51:11+00:00",
+          "days_since_pinned": 14
+        },
+        {
+          "slug": "your-hunt-for-the-ultimate-crispy-cast-iron-skillet-pizza-ends-here",
+          "title": "Your Hunt for Crispy Cast Iron Skillet Pizza Ends Here",
+          "url": "https://newdecr.com/your-hunt-for-the-ultimate-crispy-cast-iron-skillet-pizza-ends-here/",
+          "last_pinned_date": "2026-12-02",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-09T10:16:30+00:00",
+          "days_since_pinned": 18
+        },
+        {
+          "slug": "sweet-peach-lemonade-your-go-to-summer-sip",
+          "title": "Sweet Peach Lemonade Summer Sip",
+          "url": "https://newdecr.com/sweet-peach-lemonade-your-go-to-summer-sip/",
+          "last_pinned_date": "2026-11-26",
+          "times_pinned": 2,
+          "is_new": false,
+          "days_since_pinned": 24
+        },
+        {
+          "slug": "make-perfect-easy-sponge-cake-your-fluffy-dreamy-dessert-awaits",
+          "title": "Make Perfect Easy Sponge Cake Your Fluffy Dreamy Dessert Awaits",
+          "url": "https://newdecr.com/make-perfect-easy-sponge-cake-your-fluffy-dreamy-dessert-awaits/",
+          "last_pinned_date": "2026-12-04",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-06-07T04:57:56+00:00",
+          "days_since_pinned": 16
+        },
+        {
+          "slug": "sheet-pan-chicken-pita-lifesaver-when-you-have-little-time",
+          "title": "Sheet Pan Chicken Pita Lifesaver When You Have Little Time",
+          "url": "https://newdecr.com/sheet-pan-chicken-pita-lifesaver-when-you-have-little-time/",
+          "last_pinned_date": "2026-12-08",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-27T04:03:33+00:00",
+          "days_since_pinned": 12
+        },
+        {
+          "slug": "easy-duchess-potatoes-fluffy-and-full-of-flavor-evening-snacks",
+          "title": "Easy Duchess Potatoes Fluffy and Full of Flavor Evening Snacks",
+          "url": "https://newdecr.com/easy-duchess-potatoes-fluffy-and-full-of-flavor-evening-snacks/",
+          "last_pinned_date": "2026-12-08",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-31T14:45:04+00:00",
+          "days_since_pinned": 12
+        },
+        {
+          "slug": "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish",
+          "title": "Crispy Garlic Parmesan Sweet Potato One of the Easiest Side Dish",
+          "url": "https://newdecr.com/crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-08-17T18:13:31+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "mess-free-classic-pecan-pie-a-clean-kitchen-bake",
+          "title": "Mess Free Classic Pecan Pie a Clean Kitchen Bake",
+          "url": "https://newdecr.com/mess-free-classic-pecan-pie-a-clean-kitchen-bake/",
+          "last_pinned_date": "2026-12-05",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-12T08:23:17+00:00",
+          "days_since_pinned": 15
+        },
+        {
+          "slug": "lets-try-this-easiest-caramel-pudding-silky-smooth-perfection",
+          "title": "Lets Try This Easiest Caramel Pudding Silky Smooth Perfection",
+          "url": "https://newdecr.com/lets-try-this-easiest-caramel-pudding-silky-smooth-perfection/",
+          "last_pinned_date": "2026-12-07",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-07-16T16:11:25+00:00",
+          "days_since_pinned": 13
+        },
+        {
+          "slug": "the-real-thai-comfort-authentic-tom-yum-soup",
+          "title": "The Real Thai Comfort Authentic Tom Yum Soup",
+          "url": "https://newdecr.com/the-real-thai-comfort-authentic-tom-yum-soup/",
+          "last_pinned_date": "2026-12-07",
+          "times_pinned": 3,
+          "is_new": false,
+          "days_since_pinned": 13
+        },
+        {
+          "slug": "perfecting-homemade-traditional-english-trifle-layers",
+          "title": "Perfecting Homemade Traditional English Trifle Layers",
+          "url": "https://newdecr.com/perfecting-homemade-traditional-english-trifle-layers/",
+          "last_pinned_date": "2026-11-27",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-11-08T07:37:56+00:00",
+          "days_since_pinned": 23
+        }
+      ],
+      "itemStatuses": {
+        "5-ingredient-black-eyed-pea-skillet-quick-comforting": "pending",
+        "the-1-tweak-that-makes-your-sugar-cookies-truly-out-of-this-world": "pending",
+        "mushroom-stuffed-chicken-breast-your-new-weeknight-favorite": "pending",
+        "homemade-gulab-jamun-your-guide-of-sweet-perfection-of-indian-culture": "pending",
+        "creamy-smothered-chicken-and-rice-your-new-favorite-weeknight-meal": "pending",
+        "your-hunt-for-the-ultimate-crispy-cast-iron-skillet-pizza-ends-here": "pending",
+        "sweet-peach-lemonade-your-go-to-summer-sip": "pending",
+        "make-perfect-easy-sponge-cake-your-fluffy-dreamy-dessert-awaits": "pending",
+        "sheet-pan-chicken-pita-lifesaver-when-you-have-little-time": "pending",
+        "easy-duchess-potatoes-fluffy-and-full-of-flavor-evening-snacks": "pending",
+        "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish": "pending",
+        "mess-free-classic-pecan-pie-a-clean-kitchen-bake": "pending",
+        "lets-try-this-easiest-caramel-pudding-silky-smooth-perfection": "pending",
+        "the-real-thai-comfort-authentic-tom-yum-soup": "pending",
+        "perfecting-homemade-traditional-english-trifle-layers": "pending"
+      },
+      "cardMessageIds": {
+        "5-ingredient-black-eyed-pea-skillet-quick-comforting": 2387,
+        "the-1-tweak-that-makes-your-sugar-cookies-truly-out-of-this-world": 2388,
+        "mushroom-stuffed-chicken-breast-your-new-weeknight-favorite": 2389,
+        "homemade-gulab-jamun-your-guide-of-sweet-perfection-of-indian-culture": 2390,
+        "creamy-smothered-chicken-and-rice-your-new-favorite-weeknight-meal": 2391,
+        "your-hunt-for-the-ultimate-crispy-cast-iron-skillet-pizza-ends-here": 2392,
+        "sweet-peach-lemonade-your-go-to-summer-sip": 2393,
+        "make-perfect-easy-sponge-cake-your-fluffy-dreamy-dessert-awaits": 2394,
+        "sheet-pan-chicken-pita-lifesaver-when-you-have-little-time": 2395,
+        "easy-duchess-potatoes-fluffy-and-full-of-flavor-evening-snacks": 2396,
+        "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish": 2397,
+        "mess-free-classic-pecan-pie-a-clean-kitchen-bake": 2398,
+        "lets-try-this-easiest-caramel-pudding-silky-smooth-perfection": 2399,
+        "the-real-thai-comfort-authentic-tom-yum-soup": 2400,
+        "perfecting-homemade-traditional-english-trifle-layers": 2401
+      },
+      "thinPoolWarning": false,
+      "eligiblePoolSize": 123
     }
   },
   "daily_selections": {
@@ -7109,6 +7322,23 @@
       "lets-try-this-easiest-caramel-pudding-silky-smooth-perfection",
       "sweet-and-spicy-jalapeno-raspberry-chicken-your-new-favorite-weeknight-meal",
       "chocolate-covered-strawberries-valentines-day"
+    ],
+    "2026-12-20": [
+      "5-ingredient-black-eyed-pea-skillet-quick-comforting",
+      "the-1-tweak-that-makes-your-sugar-cookies-truly-out-of-this-world",
+      "mushroom-stuffed-chicken-breast-your-new-weeknight-favorite",
+      "homemade-gulab-jamun-your-guide-of-sweet-perfection-of-indian-culture",
+      "creamy-smothered-chicken-and-rice-your-new-favorite-weeknight-meal",
+      "your-hunt-for-the-ultimate-crispy-cast-iron-skillet-pizza-ends-here",
+      "sweet-peach-lemonade-your-go-to-summer-sip",
+      "make-perfect-easy-sponge-cake-your-fluffy-dreamy-dessert-awaits",
+      "sheet-pan-chicken-pita-lifesaver-when-you-have-little-time",
+      "easy-duchess-potatoes-fluffy-and-full-of-flavor-evening-snacks",
+      "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish",
+      "mess-free-classic-pecan-pie-a-clean-kitchen-bake",
+      "lets-try-this-easiest-caramel-pudding-silky-smooth-perfection",
+      "the-real-thai-comfort-authentic-tom-yum-soup",
+      "perfecting-homemade-traditional-english-trifle-layers"
     ]
   }
 }
