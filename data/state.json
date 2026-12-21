@@ -166,7 +166,8 @@
     "https://newdecr.com/chocolate-covered-strawberries-valentines-day/",
     "https://newdecr.com/red-velvet-cheesecake-bars-valentines-day/",
     "https://newdecr.com/heart-shaped-sugar-cookies-royal-icing-valentines-day/",
-    "https://newdecr.com/homemade-shamrock-shake-st-patricks-day/"
+    "https://newdecr.com/homemade-shamrock-shake-st-patricks-day/",
+    "https://newdecr.com/slow-cooker-beef-short-ribs/"
   ],
   "recipes": {
     "spooky-witch-finger-cookies-a-family-sunday-dinner-treat": {
@@ -1850,6 +1851,16 @@
       "first_seen_date": "2026-12-20",
       "is_new": true,
       "lastmod": "2026-12-19T09:26:37+00:00"
+    },
+    "slow-cooker-beef-short-ribs": {
+      "slug": "slow-cooker-beef-short-ribs",
+      "title": "Slow Cooker Beef Short Ribs",
+      "url": "https://newdecr.com/slow-cooker-beef-short-ribs/",
+      "last_pinned_date": null,
+      "times_pinned": 0,
+      "first_seen_date": "2026-12-21",
+      "is_new": true,
+      "lastmod": "2026-12-20T05:55:17+00:00"
     }
   },
   "pending_messages": {
@@ -6913,6 +6924,212 @@
       },
       "thinPoolWarning": false,
       "eligiblePoolSize": 123
+    },
+    "2026-12-21": {
+      "date": "2026-12-21",
+      "recipes": [
+        {
+          "slug": "can-just-5-ingredients-really-make-the-best-corn-cheese-balls-ever",
+          "title": "Can Just 5 Ingredients Really Make the Best Corn Cheese Balls Ever",
+          "url": "https://newdecr.com/can-just-5-ingredients-really-make-the-best-corn-cheese-balls-ever/",
+          "last_pinned_date": "2026-12-08",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-03T16:09:03+00:00",
+          "days_since_pinned": 13
+        },
+        {
+          "slug": "can-four-ingredients-really-make-exquisite-bacon-cheese-rolls",
+          "title": "Can Four Ingredients Really Make Exquisite Bacon Cheese Rolls",
+          "url": "https://newdecr.com/can-four-ingredients-really-make-exquisite-bacon-cheese-rolls/",
+          "last_pinned_date": "2026-12-08",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-23T06:13:26+00:00",
+          "days_since_pinned": 13
+        },
+        {
+          "slug": "my-secret-for-unbelievably-crispy-air-fryer-chicken-wings",
+          "title": "My Secret for Unbelievably Crispy Air Fryer Chicken Wings",
+          "url": "https://newdecr.com/my-secret-for-unbelievably-crispy-air-fryer-chicken-wings/",
+          "last_pinned_date": "2026-12-04",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-20T21:06:04+00:00",
+          "days_since_pinned": 17
+        },
+        {
+          "slug": "delicious-wholesome-pumpkin-spice-latte-your-home-brew",
+          "title": "Delicious Wholesome Pumpkin Spice Latte Your Home Brew",
+          "url": "https://newdecr.com/delicious-wholesome-pumpkin-spice-latte-your-home-brew/",
+          "last_pinned_date": "2026-12-04",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-10T17:46:13+00:00",
+          "days_since_pinned": 17
+        },
+        {
+          "slug": "the-chocolate-bombolone-is-an-italian-doughnut-that-is-a-new-favorite",
+          "title": "The Chocolate Bombolone Is an Italian Doughnut That Is a New Favorite",
+          "url": "https://newdecr.com/the-chocolate-bombolone-is-an-italian-doughnut-that-is-a-new-favorite/",
+          "last_pinned_date": "2026-12-07",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-06-09T04:05:12+00:00",
+          "days_since_pinned": 14
+        },
+        {
+          "slug": "slow-cooker-beef-short-ribs",
+          "title": "Slow Cooker Beef Short Ribs",
+          "url": "https://newdecr.com/slow-cooker-beef-short-ribs/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-12-21",
+          "is_new": true,
+          "lastmod": "2026-12-20T05:55:17+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "churu-chicken-amarillo-your-next-favorite-comfort-food",
+          "title": "Churu Chicken Amarillo Your Next Favorite Comfort Food",
+          "url": "https://newdecr.com/churu-chicken-amarillo-your-next-favorite-comfort-food/",
+          "last_pinned_date": "2026-12-02",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-20T19:58:18+00:00",
+          "days_since_pinned": 19
+        },
+        {
+          "slug": "how-i-made-the-perfect-cheeseburger",
+          "title": "How I Made Cheeseburger",
+          "url": "https://newdecr.com/how-i-made-the-perfect-cheeseburger/",
+          "last_pinned_date": "2026-12-08",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-20T19:42:14+00:00",
+          "days_since_pinned": 13
+        },
+        {
+          "slug": "graveyard-pudding-cups-spooky-fun-made-easy",
+          "title": "Graveyard Pudding Cups Spooky Fun Made Easy",
+          "url": "https://newdecr.com/graveyard-pudding-cups-spooky-fun-made-easy/",
+          "last_pinned_date": "2026-12-07",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-16T19:25:29+00:00",
+          "days_since_pinned": 14
+        },
+        {
+          "slug": "no-complex-steps-straightforward-gingerbread-cheesecake",
+          "title": "No Complex Steps Straightforward Gingerbread Cheesecake",
+          "url": "https://newdecr.com/no-complex-steps-straightforward-gingerbread-cheesecake/",
+          "last_pinned_date": "2026-12-15",
+          "times_pinned": 2,
+          "first_seen_date": "2026-12-05",
+          "is_new": false,
+          "lastmod": "2026-12-04T19:17:50+00:00",
+          "days_since_pinned": 6
+        },
+        {
+          "slug": "your-hunt-for-the-ultimate-crispy-cast-iron-skillet-pizza-ends-here",
+          "title": "Your Hunt for Crispy Cast Iron Skillet Pizza Ends Here",
+          "url": "https://newdecr.com/your-hunt-for-the-ultimate-crispy-cast-iron-skillet-pizza-ends-here/",
+          "last_pinned_date": "2026-12-02",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-09T10:16:30+00:00",
+          "days_since_pinned": 19
+        },
+        {
+          "slug": "warm-family-tradition-classic-peanut-butter-blossoms",
+          "title": "Warm Family Tradition Classic Peanut Butter Blossoms",
+          "url": "https://newdecr.com/warm-family-tradition-classic-peanut-butter-blossoms/",
+          "last_pinned_date": "2026-12-06",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-10-31T06:18:52+00:00",
+          "days_since_pinned": 15
+        },
+        {
+          "slug": "caramel-apple-perfection-season-favorite",
+          "title": "Caramel Apple Perfection Season Favorite",
+          "url": "https://newdecr.com/caramel-apple-perfection-season-favorite/",
+          "last_pinned_date": "2026-12-09",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-23T06:31:08+00:00",
+          "days_since_pinned": 12
+        },
+        {
+          "slug": "comforting-pumpkin-shepherds-pie-comforting-fall-meal",
+          "title": "Comforting Pumpkin Shepherds Pie Comforting Fall Meal",
+          "url": "https://newdecr.com/comforting-pumpkin-shepherds-pie-comforting-fall-meal/",
+          "last_pinned_date": "2026-12-04",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-22T17:28:40+00:00",
+          "days_since_pinned": 17
+        },
+        {
+          "slug": "ditch-the-store-bake-your-best-homemade-carrot-cake",
+          "title": "Ditch the Store Bake Your Best Homemade Carrot Cake",
+          "url": "https://newdecr.com/ditch-the-store-bake-your-best-homemade-carrot-cake/",
+          "last_pinned_date": "2026-12-10",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-15T04:57:06+00:00",
+          "days_since_pinned": 11
+        }
+      ],
+      "itemStatuses": {
+        "can-just-5-ingredients-really-make-the-best-corn-cheese-balls-ever": "pending",
+        "can-four-ingredients-really-make-exquisite-bacon-cheese-rolls": "pending",
+        "my-secret-for-unbelievably-crispy-air-fryer-chicken-wings": "pending",
+        "delicious-wholesome-pumpkin-spice-latte-your-home-brew": "pending",
+        "the-chocolate-bombolone-is-an-italian-doughnut-that-is-a-new-favorite": "pending",
+        "slow-cooker-beef-short-ribs": "pending",
+        "churu-chicken-amarillo-your-next-favorite-comfort-food": "pending",
+        "how-i-made-the-perfect-cheeseburger": "pending",
+        "graveyard-pudding-cups-spooky-fun-made-easy": "pending",
+        "no-complex-steps-straightforward-gingerbread-cheesecake": "pending",
+        "your-hunt-for-the-ultimate-crispy-cast-iron-skillet-pizza-ends-here": "pending",
+        "warm-family-tradition-classic-peanut-butter-blossoms": "pending",
+        "caramel-apple-perfection-season-favorite": "pending",
+        "comforting-pumpkin-shepherds-pie-comforting-fall-meal": "pending",
+        "ditch-the-store-bake-your-best-homemade-carrot-cake": "pending"
+      },
+      "cardMessageIds": {
+        "can-just-5-ingredients-really-make-the-best-corn-cheese-balls-ever": 2403,
+        "can-four-ingredients-really-make-exquisite-bacon-cheese-rolls": 2404,
+        "my-secret-for-unbelievably-crispy-air-fryer-chicken-wings": 2405,
+        "delicious-wholesome-pumpkin-spice-latte-your-home-brew": 2406,
+        "the-chocolate-bombolone-is-an-italian-doughnut-that-is-a-new-favorite": 2407,
+        "slow-cooker-beef-short-ribs": 2408,
+        "churu-chicken-amarillo-your-next-favorite-comfort-food": 2409,
+        "how-i-made-the-perfect-cheeseburger": 2410,
+        "graveyard-pudding-cups-spooky-fun-made-easy": 2411,
+        "no-complex-steps-straightforward-gingerbread-cheesecake": 2412,
+        "your-hunt-for-the-ultimate-crispy-cast-iron-skillet-pizza-ends-here": 2413,
+        "warm-family-tradition-classic-peanut-butter-blossoms": 2414,
+        "caramel-apple-perfection-season-favorite": 2415,
+        "comforting-pumpkin-shepherds-pie-comforting-fall-meal": 2416,
+        "ditch-the-store-bake-your-best-homemade-carrot-cake": 2417
+      },
+      "thinPoolWarning": false,
+      "eligiblePoolSize": 157
     }
   },
   "daily_selections": {
@@ -7339,6 +7556,23 @@
       "lets-try-this-easiest-caramel-pudding-silky-smooth-perfection",
       "the-real-thai-comfort-authentic-tom-yum-soup",
       "perfecting-homemade-traditional-english-trifle-layers"
+    ],
+    "2026-12-21": [
+      "can-just-5-ingredients-really-make-the-best-corn-cheese-balls-ever",
+      "can-four-ingredients-really-make-exquisite-bacon-cheese-rolls",
+      "my-secret-for-unbelievably-crispy-air-fryer-chicken-wings",
+      "delicious-wholesome-pumpkin-spice-latte-your-home-brew",
+      "the-chocolate-bombolone-is-an-italian-doughnut-that-is-a-new-favorite",
+      "slow-cooker-beef-short-ribs",
+      "churu-chicken-amarillo-your-next-favorite-comfort-food",
+      "how-i-made-the-perfect-cheeseburger",
+      "graveyard-pudding-cups-spooky-fun-made-easy",
+      "no-complex-steps-straightforward-gingerbread-cheesecake",
+      "your-hunt-for-the-ultimate-crispy-cast-iron-skillet-pizza-ends-here",
+      "warm-family-tradition-classic-peanut-butter-blossoms",
+      "caramel-apple-perfection-season-favorite",
+      "comforting-pumpkin-shepherds-pie-comforting-fall-meal",
+      "ditch-the-store-bake-your-best-homemade-carrot-cake"
     ]
   }
 }
