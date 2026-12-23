@@ -7334,6 +7334,210 @@
       },
       "thinPoolWarning": false,
       "eligiblePoolSize": 172
+    },
+    "2026-12-23": {
+      "date": "2026-12-23",
+      "recipes": [
+        {
+          "slug": "churu-chicken-amarillo-your-next-favorite-comfort-food",
+          "title": "Churu Chicken Amarillo Your Next Favorite Comfort Food",
+          "url": "https://newdecr.com/churu-chicken-amarillo-your-next-favorite-comfort-food/",
+          "last_pinned_date": "2026-12-02",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-20T19:58:18+00:00",
+          "days_since_pinned": 21
+        },
+        {
+          "slug": "slow-cooker-beef-short-ribs",
+          "title": "Slow Cooker Beef Short Ribs",
+          "url": "https://newdecr.com/slow-cooker-beef-short-ribs/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-12-21",
+          "is_new": true,
+          "lastmod": "2026-12-20T05:55:17+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "sweet-tangy-perfectly-balanced-sweet-potato-casserole",
+          "title": "Sweet Tangy Perfectly Balanced Sweet Potato Casserole",
+          "url": "https://newdecr.com/sweet-tangy-perfectly-balanced-sweet-potato-casserole/",
+          "last_pinned_date": "2026-11-30",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-23T05:53:47+00:00",
+          "days_since_pinned": 23
+        },
+        {
+          "slug": "insanely-good-baked-brie-with-cranberry-super-easy-party-appetizer",
+          "title": "Insanely Good Baked Brie with Cranberry Super Easy Party Appetizer",
+          "url": "https://newdecr.com/insanely-good-baked-brie-with-cranberry-super-easy-party-appetizer/",
+          "last_pinned_date": "2026-12-09",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-10-31T18:05:32+00:00",
+          "days_since_pinned": 14
+        },
+        {
+          "slug": "comforting-pumpkin-shepherds-pie-comforting-fall-meal",
+          "title": "Comforting Pumpkin Shepherds Pie Comforting Fall Meal",
+          "url": "https://newdecr.com/comforting-pumpkin-shepherds-pie-comforting-fall-meal/",
+          "last_pinned_date": "2026-12-04",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-22T17:28:40+00:00",
+          "days_since_pinned": 19
+        },
+        {
+          "slug": "sweet-potato-turkey-chili-fall-dinner-hack",
+          "title": "Sweet Potato Turkey Chili Fall Dinner Hack",
+          "url": "https://newdecr.com/sweet-potato-turkey-chili-fall-dinner-hack/",
+          "last_pinned_date": "2026-12-10",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-06T13:30:48+00:00",
+          "days_since_pinned": 13
+        },
+        {
+          "slug": "spooky-sweet-fun-full-guide-to-making-best-halloween-decorative-cookies",
+          "title": "Spooky Sweet Fun Full Guide to Making Best Halloween Decorative Cookies",
+          "url": "https://newdecr.com/spooky-sweet-fun-full-guide-to-making-best-halloween-decorative-cookies/",
+          "last_pinned_date": "2026-12-15",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-21T07:48:39+00:00",
+          "days_since_pinned": 8
+        },
+        {
+          "slug": "seriously-good-garlic-cheese-bread-breakfast-done-right",
+          "title": "Garlic Cheese Bread Breakfast Done Right",
+          "url": "https://newdecr.com/seriously-good-garlic-cheese-bread-breakfast-done-right/",
+          "last_pinned_date": "2026-12-05",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-20T19:56:41+00:00",
+          "days_since_pinned": 18
+        },
+        {
+          "slug": "5-ingredient-sausage-cheddar-stuffed-mushrooms-dinner-made-easy",
+          "title": "5 Ingredient Sausage Cheddar Stuffed Mushrooms Dinner Made Easy",
+          "url": "https://newdecr.com/5-ingredient-sausage-cheddar-stuffed-mushrooms-dinner-made-easy/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-10-31T06:01:35+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding",
+          "title": "Escape to the Tropics with This Easy Pina Colada Chia Pudding",
+          "url": "https://newdecr.com/escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-08-27T16:19:22+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "homemade-shamrock-shake-st-patricks-day",
+          "title": "Homemade Shamrock Shake St Patricks Day",
+          "url": "https://newdecr.com/homemade-shamrock-shake-st-patricks-day/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-12-20",
+          "is_new": true,
+          "lastmod": "2026-12-19T09:26:37+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "can-four-ingredients-really-make-exquisite-bacon-cheese-rolls",
+          "title": "Can Four Ingredients Really Make Exquisite Bacon Cheese Rolls",
+          "url": "https://newdecr.com/can-four-ingredients-really-make-exquisite-bacon-cheese-rolls/",
+          "last_pinned_date": "2026-12-08",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-23T06:13:26+00:00",
+          "days_since_pinned": 15
+        },
+        {
+          "slug": "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish",
+          "title": "Crispy Garlic Parmesan Sweet Potato One of the Easiest Side Dish",
+          "url": "https://newdecr.com/crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-08-17T18:13:31+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "the-secret-to-a-stunning-no-melt-ice-cream-cake",
+          "title": "The Secret to a Stunning No Melt Ice Cream Cake",
+          "url": "https://newdecr.com/the-secret-to-a-stunning-no-melt-ice-cream-cake/",
+          "last_pinned_date": "2026-11-30",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-10-02T15:23:49+00:00",
+          "days_since_pinned": 23
+        },
+        {
+          "slug": "the-real-thai-comfort-authentic-tom-yum-soup",
+          "title": "The Real Thai Comfort Authentic Tom Yum Soup",
+          "url": "https://newdecr.com/the-real-thai-comfort-authentic-tom-yum-soup/",
+          "last_pinned_date": "2026-12-07",
+          "times_pinned": 3,
+          "is_new": false,
+          "days_since_pinned": 16
+        }
+      ],
+      "itemStatuses": {
+        "churu-chicken-amarillo-your-next-favorite-comfort-food": "pending",
+        "slow-cooker-beef-short-ribs": "pending",
+        "sweet-tangy-perfectly-balanced-sweet-potato-casserole": "pending",
+        "insanely-good-baked-brie-with-cranberry-super-easy-party-appetizer": "pending",
+        "comforting-pumpkin-shepherds-pie-comforting-fall-meal": "pending",
+        "sweet-potato-turkey-chili-fall-dinner-hack": "pending",
+        "spooky-sweet-fun-full-guide-to-making-best-halloween-decorative-cookies": "pending",
+        "seriously-good-garlic-cheese-bread-breakfast-done-right": "pending",
+        "5-ingredient-sausage-cheddar-stuffed-mushrooms-dinner-made-easy": "pending",
+        "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding": "pending",
+        "homemade-shamrock-shake-st-patricks-day": "pending",
+        "can-four-ingredients-really-make-exquisite-bacon-cheese-rolls": "pending",
+        "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish": "pending",
+        "the-secret-to-a-stunning-no-melt-ice-cream-cake": "pending",
+        "the-real-thai-comfort-authentic-tom-yum-soup": "pending"
+      },
+      "cardMessageIds": {
+        "churu-chicken-amarillo-your-next-favorite-comfort-food": 2435,
+        "slow-cooker-beef-short-ribs": 2436,
+        "sweet-tangy-perfectly-balanced-sweet-potato-casserole": 2437,
+        "insanely-good-baked-brie-with-cranberry-super-easy-party-appetizer": 2438,
+        "comforting-pumpkin-shepherds-pie-comforting-fall-meal": 2439,
+        "sweet-potato-turkey-chili-fall-dinner-hack": 2440,
+        "spooky-sweet-fun-full-guide-to-making-best-halloween-decorative-cookies": 2441,
+        "seriously-good-garlic-cheese-bread-breakfast-done-right": 2442,
+        "5-ingredient-sausage-cheddar-stuffed-mushrooms-dinner-made-easy": 2443,
+        "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding": 2444,
+        "homemade-shamrock-shake-st-patricks-day": 2445,
+        "can-four-ingredients-really-make-exquisite-bacon-cheese-rolls": 2446,
+        "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish": 2447,
+        "the-secret-to-a-stunning-no-melt-ice-cream-cake": 2448,
+        "the-real-thai-comfort-authentic-tom-yum-soup": 2449
+      },
+      "thinPoolWarning": false,
+      "eligiblePoolSize": 172
     }
   },
   "daily_selections": {
@@ -7794,6 +7998,23 @@
       "hearty-sausage-egg-and-cheese-breakfast-casserole-your-weekend-brunch-hero",
       "instant-craving-cure-spicy-chipotle-egg-sandwiches",
       "the-chocolate-bombolone-is-an-italian-doughnut-that-is-a-new-favorite"
+    ],
+    "2026-12-23": [
+      "churu-chicken-amarillo-your-next-favorite-comfort-food",
+      "slow-cooker-beef-short-ribs",
+      "sweet-tangy-perfectly-balanced-sweet-potato-casserole",
+      "insanely-good-baked-brie-with-cranberry-super-easy-party-appetizer",
+      "comforting-pumpkin-shepherds-pie-comforting-fall-meal",
+      "sweet-potato-turkey-chili-fall-dinner-hack",
+      "spooky-sweet-fun-full-guide-to-making-best-halloween-decorative-cookies",
+      "seriously-good-garlic-cheese-bread-breakfast-done-right",
+      "5-ingredient-sausage-cheddar-stuffed-mushrooms-dinner-made-easy",
+      "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding",
+      "homemade-shamrock-shake-st-patricks-day",
+      "can-four-ingredients-really-make-exquisite-bacon-cheese-rolls",
+      "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish",
+      "the-secret-to-a-stunning-no-melt-ice-cream-cake",
+      "the-real-thai-comfort-authentic-tom-yum-soup"
     ]
   }
 }
