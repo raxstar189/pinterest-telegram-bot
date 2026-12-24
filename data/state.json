@@ -7538,6 +7538,208 @@
       },
       "thinPoolWarning": false,
       "eligiblePoolSize": 172
+    },
+    "2026-12-24": {
+      "date": "2026-12-24",
+      "recipes": [
+        {
+          "slug": "rum-soaked-fried-pineapple-your-new-favorite-tropical-treat",
+          "title": "Rum Soaked Fried Pineapple Tropical Treat",
+          "url": "https://newdecr.com/rum-soaked-fried-pineapple-your-new-favorite-tropical-treat/",
+          "last_pinned_date": "2026-12-04",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-11T06:19:31+00:00",
+          "days_since_pinned": 20
+        },
+        {
+          "slug": "baked-feta-eggs-your-new-favorite-easy-meal",
+          "title": "Baked Feta Eggs Easy Meal",
+          "url": "https://newdecr.com/baked-feta-eggs-your-new-favorite-easy-meal/",
+          "last_pinned_date": "2026-12-15",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-05T06:38:51+00:00",
+          "days_since_pinned": 9
+        },
+        {
+          "slug": "make-perfect-easy-sponge-cake-your-fluffy-dreamy-dessert-awaits",
+          "title": "Make Perfect Easy Sponge Cake Your Fluffy Dreamy Dessert Awaits",
+          "url": "https://newdecr.com/make-perfect-easy-sponge-cake-your-fluffy-dreamy-dessert-awaits/",
+          "last_pinned_date": "2026-12-04",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-06-07T04:57:56+00:00",
+          "days_since_pinned": 20
+        },
+        {
+          "slug": "ditch-the-store-bake-your-best-homemade-carrot-cake",
+          "title": "Ditch the Store Bake Your Best Homemade Carrot Cake",
+          "url": "https://newdecr.com/ditch-the-store-bake-your-best-homemade-carrot-cake/",
+          "last_pinned_date": "2026-12-10",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-15T04:57:06+00:00",
+          "days_since_pinned": 14
+        },
+        {
+          "slug": "your-new-go-to-simple-italian-pasta-salad-thats-always-a-hit",
+          "title": "Your New Go to Simple Italian Pasta Salad Thats Always a Hit",
+          "url": "https://newdecr.com/your-new-go-to-simple-italian-pasta-salad-thats-always-a-hit/",
+          "last_pinned_date": "2026-12-04",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-20T19:55:10+00:00",
+          "days_since_pinned": 20
+        },
+        {
+          "slug": "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish",
+          "title": "Crispy Garlic Parmesan Sweet Potato One of the Easiest Side Dish",
+          "url": "https://newdecr.com/crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-08-17T18:13:31+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "hot-honey-shrimp-your-new-weeknight-obsession",
+          "title": "Hot Honey Shrimp Your New Weeknight Obsession",
+          "url": "https://newdecr.com/hot-honey-shrimp-your-new-weeknight-obsession/",
+          "last_pinned_date": "2026-11-28",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-20T20:00:08+00:00",
+          "days_since_pinned": 26
+        },
+        {
+          "slug": "budget-friendly-mummy-jalapeno-poppers-50-taste-5-cost",
+          "title": "Budget Friendly Mummy Jalapeno Poppers 50 Taste 5 Cost",
+          "url": "https://newdecr.com/budget-friendly-mummy-jalapeno-poppers-50-taste-5-cost/",
+          "last_pinned_date": "2026-12-04",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-01T09:42:03+00:00",
+          "days_since_pinned": 20
+        },
+        {
+          "slug": "sweet-peach-lemonade-your-go-to-summer-sip",
+          "title": "Sweet Peach Lemonade Summer Sip",
+          "url": "https://newdecr.com/sweet-peach-lemonade-your-go-to-summer-sip/",
+          "last_pinned_date": "2026-11-26",
+          "times_pinned": 2,
+          "is_new": false,
+          "days_since_pinned": 28
+        },
+        {
+          "slug": "versatile-mini-pancake-bites-perfect-for-any-meal",
+          "title": "Versatile Mini Pancake Bites Perfect for Any Meal",
+          "url": "https://newdecr.com/versatile-mini-pancake-bites-perfect-for-any-meal/",
+          "last_pinned_date": "2026-12-07",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-31T17:01:05+00:00",
+          "days_since_pinned": 17
+        },
+        {
+          "slug": "red-velvet-cheesecake-bars-valentines-day",
+          "title": "Red Velvet Cheesecake Bars Valentines Day",
+          "url": "https://newdecr.com/red-velvet-cheesecake-bars-valentines-day/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-12-19",
+          "is_new": true,
+          "lastmod": "2026-12-18T04:28:37+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "easy-comfort-glazed-brown-sugar-meatloaf-recipe",
+          "title": "Easy Comfort Glazed Brown Sugar Meatloaf Recipe",
+          "url": "https://newdecr.com/easy-comfort-glazed-brown-sugar-meatloaf-recipe/",
+          "last_pinned_date": "2026-12-11",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-11-22T19:03:16+00:00",
+          "days_since_pinned": 13
+        },
+        {
+          "slug": "mini-funfetti-yogurt-muffins-fun-in-every-bite",
+          "title": "Mini Funfetti Yogurt Muffins Fun in Every Bite",
+          "url": "https://newdecr.com/mini-funfetti-yogurt-muffins-fun-in-every-bite/",
+          "last_pinned_date": "2026-12-08",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-23T05:35:57+00:00",
+          "days_since_pinned": 16
+        },
+        {
+          "slug": "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudd",
+          "title": "escape to the tropics with this easy pina colada chia pudd",
+          "url": "https://newdecr.com/escape-to-the-tropics-with-this-easy-pina-colada-chia-pudd/",
+          "last_pinned_date": "2026-12-16",
+          "times_pinned": 10,
+          "is_new": false,
+          "days_since_pinned": 8
+        },
+        {
+          "slug": "crispy-flavorful-easy-air-fried-chicken-bread-roll",
+          "title": "Crispy Flavorful Easy Air Fried Chicken Bread Roll",
+          "url": "https://newdecr.com/crispy-flavorful-easy-air-fried-chicken-bread-roll/",
+          "last_pinned_date": "2026-12-10",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-07-28T05:14:40+00:00",
+          "days_since_pinned": 14
+        }
+      ],
+      "itemStatuses": {
+        "rum-soaked-fried-pineapple-your-new-favorite-tropical-treat": "pending",
+        "baked-feta-eggs-your-new-favorite-easy-meal": "pending",
+        "make-perfect-easy-sponge-cake-your-fluffy-dreamy-dessert-awaits": "pending",
+        "ditch-the-store-bake-your-best-homemade-carrot-cake": "pending",
+        "your-new-go-to-simple-italian-pasta-salad-thats-always-a-hit": "pending",
+        "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish": "pending",
+        "hot-honey-shrimp-your-new-weeknight-obsession": "pending",
+        "budget-friendly-mummy-jalapeno-poppers-50-taste-5-cost": "pending",
+        "sweet-peach-lemonade-your-go-to-summer-sip": "pending",
+        "versatile-mini-pancake-bites-perfect-for-any-meal": "pending",
+        "red-velvet-cheesecake-bars-valentines-day": "pending",
+        "easy-comfort-glazed-brown-sugar-meatloaf-recipe": "pending",
+        "mini-funfetti-yogurt-muffins-fun-in-every-bite": "pending",
+        "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudd": "pending",
+        "crispy-flavorful-easy-air-fried-chicken-bread-roll": "pending"
+      },
+      "cardMessageIds": {
+        "rum-soaked-fried-pineapple-your-new-favorite-tropical-treat": 2451,
+        "baked-feta-eggs-your-new-favorite-easy-meal": 2452,
+        "make-perfect-easy-sponge-cake-your-fluffy-dreamy-dessert-awaits": 2453,
+        "ditch-the-store-bake-your-best-homemade-carrot-cake": 2454,
+        "your-new-go-to-simple-italian-pasta-salad-thats-always-a-hit": 2455,
+        "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish": 2456,
+        "hot-honey-shrimp-your-new-weeknight-obsession": 2457,
+        "budget-friendly-mummy-jalapeno-poppers-50-taste-5-cost": 2458,
+        "sweet-peach-lemonade-your-go-to-summer-sip": 2459,
+        "versatile-mini-pancake-bites-perfect-for-any-meal": 2460,
+        "red-velvet-cheesecake-bars-valentines-day": 2461,
+        "easy-comfort-glazed-brown-sugar-meatloaf-recipe": 2462,
+        "mini-funfetti-yogurt-muffins-fun-in-every-bite": 2463,
+        "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudd": 2464,
+        "crispy-flavorful-easy-air-fried-chicken-bread-roll": 2465
+      },
+      "thinPoolWarning": false,
+      "eligiblePoolSize": 172
     }
   },
   "daily_selections": {
@@ -8015,6 +8217,23 @@
       "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish",
       "the-secret-to-a-stunning-no-melt-ice-cream-cake",
       "the-real-thai-comfort-authentic-tom-yum-soup"
+    ],
+    "2026-12-24": [
+      "rum-soaked-fried-pineapple-your-new-favorite-tropical-treat",
+      "baked-feta-eggs-your-new-favorite-easy-meal",
+      "make-perfect-easy-sponge-cake-your-fluffy-dreamy-dessert-awaits",
+      "ditch-the-store-bake-your-best-homemade-carrot-cake",
+      "your-new-go-to-simple-italian-pasta-salad-thats-always-a-hit",
+      "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish",
+      "hot-honey-shrimp-your-new-weeknight-obsession",
+      "budget-friendly-mummy-jalapeno-poppers-50-taste-5-cost",
+      "sweet-peach-lemonade-your-go-to-summer-sip",
+      "versatile-mini-pancake-bites-perfect-for-any-meal",
+      "red-velvet-cheesecake-bars-valentines-day",
+      "easy-comfort-glazed-brown-sugar-meatloaf-recipe",
+      "mini-funfetti-yogurt-muffins-fun-in-every-bite",
+      "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudd",
+      "crispy-flavorful-easy-air-fried-chicken-bread-roll"
     ]
   }
 }
