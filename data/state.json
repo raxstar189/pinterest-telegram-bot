@@ -167,7 +167,8 @@
     "https://newdecr.com/red-velvet-cheesecake-bars-valentines-day/",
     "https://newdecr.com/heart-shaped-sugar-cookies-royal-icing-valentines-day/",
     "https://newdecr.com/homemade-shamrock-shake-st-patricks-day/",
-    "https://newdecr.com/slow-cooker-beef-short-ribs/"
+    "https://newdecr.com/slow-cooker-beef-short-ribs/",
+    "https://newdecr.com/molten-chocolate-lava-cakes-for-two/"
   ],
   "recipes": {
     "spooky-witch-finger-cookies-a-family-sunday-dinner-treat": {
@@ -1861,6 +1862,16 @@
       "first_seen_date": "2026-12-21",
       "is_new": true,
       "lastmod": "2026-12-20T05:55:17+00:00"
+    },
+    "molten-chocolate-lava-cakes-for-two": {
+      "slug": "molten-chocolate-lava-cakes-for-two",
+      "title": "Molten Chocolate Lava Cakes for Two",
+      "url": "https://newdecr.com/molten-chocolate-lava-cakes-for-two/",
+      "last_pinned_date": null,
+      "times_pinned": 0,
+      "first_seen_date": "2026-12-25",
+      "is_new": true,
+      "lastmod": "2026-12-24T12:09:44+00:00"
     }
   },
   "pending_messages": {
@@ -7740,6 +7751,208 @@
       },
       "thinPoolWarning": false,
       "eligiblePoolSize": 172
+    },
+    "2026-12-25": {
+      "date": "2026-12-25",
+      "recipes": [
+        {
+          "slug": "chocolate-covered-strawberries-valentines-day",
+          "title": "Chocolate Covered Strawberries Valentines Day",
+          "url": "https://newdecr.com/chocolate-covered-strawberries-valentines-day/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-12-18",
+          "is_new": true,
+          "lastmod": "2026-12-17T16:06:40+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "hot-honey-shrimp-your-new-weeknight-obsession",
+          "title": "Hot Honey Shrimp Your New Weeknight Obsession",
+          "url": "https://newdecr.com/hot-honey-shrimp-your-new-weeknight-obsession/",
+          "last_pinned_date": "2026-11-28",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-20T20:00:08+00:00",
+          "days_since_pinned": 27
+        },
+        {
+          "slug": "the-real-thai-comfort-authentic-tom-yum-soup",
+          "title": "The Real Thai Comfort Authentic Tom Yum Soup",
+          "url": "https://newdecr.com/the-real-thai-comfort-authentic-tom-yum-soup/",
+          "last_pinned_date": "2026-12-07",
+          "times_pinned": 3,
+          "is_new": false,
+          "days_since_pinned": 18
+        },
+        {
+          "slug": "homemade-gulab-jamun-your-guide-of-sweet-perfection-of-indian-culture",
+          "title": "Homemade Gulab Jamun Your Guide of Sweet Perfection of Indian Culture",
+          "url": "https://newdecr.com/homemade-gulab-jamun-your-guide-of-sweet-perfection-of-indian-culture/",
+          "last_pinned_date": "2026-12-05",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-04T04:55:07+00:00",
+          "days_since_pinned": 20
+        },
+        {
+          "slug": "mushroom-stuffed-chicken-breast-your-new-weeknight-favorite",
+          "title": "Mushroom Stuffed Chicken Breast Your New Weeknight Favorite",
+          "url": "https://newdecr.com/mushroom-stuffed-chicken-breast-your-new-weeknight-favorite/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-04-20T20:04:16+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "sweet-tangy-garlic-herb-roasted-turkey-delight",
+          "title": "Sweet Tangy Garlic Herb Roasted Turkey Delight",
+          "url": "https://newdecr.com/sweet-tangy-garlic-herb-roasted-turkey-delight/",
+          "last_pinned_date": "2026-12-06",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-01T09:12:46+00:00",
+          "days_since_pinned": 19
+        },
+        {
+          "slug": "easy-comfort-effortless-champagne-jello-shots-for-new-years-eve",
+          "title": "Easy Comfort Effortless Champagne Jello Shots for New Years Eve",
+          "url": "https://newdecr.com/easy-comfort-effortless-champagne-jello-shots-for-new-years-eve/",
+          "last_pinned_date": "2026-12-16",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-10-19T05:34:14+00:00",
+          "days_since_pinned": 9
+        },
+        {
+          "slug": "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish",
+          "title": "Crispy Garlic Parmesan Sweet Potato One of the Easiest Side Dish",
+          "url": "https://newdecr.com/crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-08-17T18:13:31+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "make-perfect-easy-sponge-cake-your-fluffy-dreamy-dessert-awaits",
+          "title": "Make Perfect Easy Sponge Cake Your Fluffy Dreamy Dessert Awaits",
+          "url": "https://newdecr.com/make-perfect-easy-sponge-cake-your-fluffy-dreamy-dessert-awaits/",
+          "last_pinned_date": "2026-12-04",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-06-07T04:57:56+00:00",
+          "days_since_pinned": 21
+        },
+        {
+          "slug": "the-picky-eater-approved-strawberry-chia-pudding",
+          "title": "The Picky Eater Approved Strawberry Chia Pudding",
+          "url": "https://newdecr.com/the-picky-eater-approved-strawberry-chia-pudding/",
+          "last_pinned_date": "2026-12-06",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-04T03:47:58+00:00",
+          "days_since_pinned": 19
+        },
+        {
+          "slug": "sweet-and-spicy-jalapeno-raspberry-chicken-your-new-favorite-weeknight-meal",
+          "title": "Sweet and Spicy Jalapeno Raspberry Chicken Weeknight Meal",
+          "url": "https://newdecr.com/sweet-and-spicy-jalapeno-raspberry-chicken-your-new-favorite-weeknight-meal/",
+          "last_pinned_date": "2026-12-11",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-08T19:04:49+00:00",
+          "days_since_pinned": 14
+        },
+        {
+          "slug": "crispy-air-fryer-fried-pickles-super-easy-15-min-snack",
+          "title": "Crispy Air Fryer Fried Pickles Super Easy 15 Min Snack",
+          "url": "https://newdecr.com/crispy-air-fryer-fried-pickles-super-easy-15-min-snack/",
+          "last_pinned_date": "2026-12-04",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-16T20:16:49+00:00",
+          "days_since_pinned": 21
+        },
+        {
+          "slug": "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding",
+          "title": "Escape to the Tropics with This Easy Pina Colada Chia Pudding",
+          "url": "https://newdecr.com/escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-11-26",
+          "is_new": true,
+          "lastmod": "2026-08-27T16:19:22+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "ghost-oreo-balls-spooky-sweet-treats-for-halloween",
+          "title": "Ghost Oreo Balls Spooky Sweet Treats for Halloween",
+          "url": "https://newdecr.com/ghost-oreo-balls-spooky-sweet-treats-for-halloween/",
+          "last_pinned_date": "2026-12-16",
+          "times_pinned": 3,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-22T17:45:21+00:00",
+          "days_since_pinned": 9
+        },
+        {
+          "slug": "christmas-sugar-cookies-your-family-will-adore",
+          "title": "Christmas Sugar Cookies Your Family Will Adore",
+          "url": "https://newdecr.com/christmas-sugar-cookies-your-family-will-adore/",
+          "last_pinned_date": "2026-12-15",
+          "times_pinned": 5,
+          "is_new": false,
+          "days_since_pinned": 10
+        }
+      ],
+      "itemStatuses": {
+        "chocolate-covered-strawberries-valentines-day": "pending",
+        "hot-honey-shrimp-your-new-weeknight-obsession": "pending",
+        "the-real-thai-comfort-authentic-tom-yum-soup": "pending",
+        "homemade-gulab-jamun-your-guide-of-sweet-perfection-of-indian-culture": "pending",
+        "mushroom-stuffed-chicken-breast-your-new-weeknight-favorite": "pending",
+        "sweet-tangy-garlic-herb-roasted-turkey-delight": "pending",
+        "easy-comfort-effortless-champagne-jello-shots-for-new-years-eve": "pending",
+        "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish": "pending",
+        "make-perfect-easy-sponge-cake-your-fluffy-dreamy-dessert-awaits": "pending",
+        "the-picky-eater-approved-strawberry-chia-pudding": "pending",
+        "sweet-and-spicy-jalapeno-raspberry-chicken-your-new-favorite-weeknight-meal": "pending",
+        "crispy-air-fryer-fried-pickles-super-easy-15-min-snack": "pending",
+        "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding": "pending",
+        "ghost-oreo-balls-spooky-sweet-treats-for-halloween": "pending",
+        "christmas-sugar-cookies-your-family-will-adore": "pending"
+      },
+      "cardMessageIds": {
+        "chocolate-covered-strawberries-valentines-day": 2467,
+        "hot-honey-shrimp-your-new-weeknight-obsession": 2468,
+        "the-real-thai-comfort-authentic-tom-yum-soup": 2469,
+        "homemade-gulab-jamun-your-guide-of-sweet-perfection-of-indian-culture": 2470,
+        "mushroom-stuffed-chicken-breast-your-new-weeknight-favorite": 2471,
+        "sweet-tangy-garlic-herb-roasted-turkey-delight": 2472,
+        "easy-comfort-effortless-champagne-jello-shots-for-new-years-eve": 2473,
+        "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish": 2474,
+        "make-perfect-easy-sponge-cake-your-fluffy-dreamy-dessert-awaits": 2475,
+        "the-picky-eater-approved-strawberry-chia-pudding": 2476,
+        "sweet-and-spicy-jalapeno-raspberry-chicken-your-new-favorite-weeknight-meal": 2477,
+        "crispy-air-fryer-fried-pickles-super-easy-15-min-snack": 2478,
+        "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding": 2479,
+        "ghost-oreo-balls-spooky-sweet-treats-for-halloween": 2480,
+        "christmas-sugar-cookies-your-family-will-adore": 2481
+      },
+      "thinPoolWarning": false,
+      "eligiblePoolSize": 173
     }
   },
   "daily_selections": {
@@ -8234,6 +8447,23 @@
       "mini-funfetti-yogurt-muffins-fun-in-every-bite",
       "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudd",
       "crispy-flavorful-easy-air-fried-chicken-bread-roll"
+    ],
+    "2026-12-25": [
+      "chocolate-covered-strawberries-valentines-day",
+      "hot-honey-shrimp-your-new-weeknight-obsession",
+      "the-real-thai-comfort-authentic-tom-yum-soup",
+      "homemade-gulab-jamun-your-guide-of-sweet-perfection-of-indian-culture",
+      "mushroom-stuffed-chicken-breast-your-new-weeknight-favorite",
+      "sweet-tangy-garlic-herb-roasted-turkey-delight",
+      "easy-comfort-effortless-champagne-jello-shots-for-new-years-eve",
+      "crispy-garlic-parmesan-sweet-potato-one-of-the-easiest-side-dish",
+      "make-perfect-easy-sponge-cake-your-fluffy-dreamy-dessert-awaits",
+      "the-picky-eater-approved-strawberry-chia-pudding",
+      "sweet-and-spicy-jalapeno-raspberry-chicken-your-new-favorite-weeknight-meal",
+      "crispy-air-fryer-fried-pickles-super-easy-15-min-snack",
+      "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding",
+      "ghost-oreo-balls-spooky-sweet-treats-for-halloween",
+      "christmas-sugar-cookies-your-family-will-adore"
     ]
   }
 }
