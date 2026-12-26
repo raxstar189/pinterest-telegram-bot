@@ -168,7 +168,9 @@
     "https://newdecr.com/heart-shaped-sugar-cookies-royal-icing-valentines-day/",
     "https://newdecr.com/homemade-shamrock-shake-st-patricks-day/",
     "https://newdecr.com/slow-cooker-beef-short-ribs/",
-    "https://newdecr.com/molten-chocolate-lava-cakes-for-two/"
+    "https://newdecr.com/molten-chocolate-lava-cakes-for-two/",
+    "https://newdecr.com/buffalo-chicken-dip/",
+    "https://newdecr.com/irish-cottage-pie-colcannon-topping/"
   ],
   "recipes": {
     "spooky-witch-finger-cookies-a-family-sunday-dinner-treat": {
@@ -1872,6 +1874,26 @@
       "first_seen_date": "2026-12-25",
       "is_new": true,
       "lastmod": "2026-12-24T12:09:44+00:00"
+    },
+    "buffalo-chicken-dip": {
+      "slug": "buffalo-chicken-dip",
+      "title": "Buffalo Chicken Dip",
+      "url": "https://newdecr.com/buffalo-chicken-dip/",
+      "last_pinned_date": null,
+      "times_pinned": 0,
+      "first_seen_date": "2026-12-26",
+      "is_new": true,
+      "lastmod": "2026-12-25T15:05:05+00:00"
+    },
+    "irish-cottage-pie-colcannon-topping": {
+      "slug": "irish-cottage-pie-colcannon-topping",
+      "title": "Irish Cottage Pie Colcannon Topping",
+      "url": "https://newdecr.com/irish-cottage-pie-colcannon-topping/",
+      "last_pinned_date": null,
+      "times_pinned": 0,
+      "first_seen_date": "2026-12-26",
+      "is_new": true,
+      "lastmod": "2026-12-25T15:32:59+00:00"
     }
   },
   "pending_messages": {
@@ -7953,6 +7975,210 @@
       },
       "thinPoolWarning": false,
       "eligiblePoolSize": 173
+    },
+    "2026-12-26": {
+      "date": "2026-12-26",
+      "recipes": [
+        {
+          "slug": "easy-comfort-effortless-champagne-jello-shots-for-new-years-eve",
+          "title": "Easy Comfort Effortless Champagne Jello Shots for New Years Eve",
+          "url": "https://newdecr.com/easy-comfort-effortless-champagne-jello-shots-for-new-years-eve/",
+          "last_pinned_date": "2026-12-16",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-10-19T05:34:14+00:00",
+          "days_since_pinned": 10
+        },
+        {
+          "slug": "can-four-ingredients-really-make-exquisite-bacon-cheese-rolls",
+          "title": "Can Four Ingredients Really Make Exquisite Bacon Cheese Rolls",
+          "url": "https://newdecr.com/can-four-ingredients-really-make-exquisite-bacon-cheese-rolls/",
+          "last_pinned_date": "2026-12-08",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-23T06:13:26+00:00",
+          "days_since_pinned": 18
+        },
+        {
+          "slug": "savory-umami-creamy-ravioli-soup-a-comforting-bowl",
+          "title": "Savory Umami Creamy Ravioli Soup a Comforting Bowl",
+          "url": "https://newdecr.com/savory-umami-creamy-ravioli-soup-a-comforting-bowl/",
+          "last_pinned_date": "2026-12-02",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-03T16:29:21+00:00",
+          "days_since_pinned": 24
+        },
+        {
+          "slug": "cinnamon-roll-apple-lasagna-the-upgraded-cinnamon-roll",
+          "title": "Cinnamon Roll Apple Lasagna the Upgraded Cinnamon Roll",
+          "url": "https://newdecr.com/cinnamon-roll-apple-lasagna-the-upgraded-cinnamon-roll/",
+          "last_pinned_date": "2026-12-06",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-26T05:08:08+00:00",
+          "days_since_pinned": 20
+        },
+        {
+          "slug": "brown-sugar-overnight-oats-your-easy-delicious-morning-fix",
+          "title": "Brown Sugar Overnight Oats Your Easy Delicious Morning Fix",
+          "url": "https://newdecr.com/brown-sugar-overnight-oats-your-easy-delicious-morning-fix/",
+          "last_pinned_date": "2026-11-30",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-05T13:09:59+00:00",
+          "days_since_pinned": 26
+        },
+        {
+          "slug": "weekend-brunch-favorite-crispy-salt-and-vinegar-wings",
+          "title": "Weekend Brunch Favorite Crispy Salt and Vinegar Wings",
+          "url": "https://newdecr.com/weekend-brunch-favorite-crispy-salt-and-vinegar-wings/",
+          "last_pinned_date": "2026-12-10",
+          "times_pinned": 3,
+          "is_new": false,
+          "days_since_pinned": 16
+        },
+        {
+          "slug": "the-flavor-secret-behind-amazing-christmas-crockpot-candy",
+          "title": "The Flavor Secret Behind Amazing Christmas Crockpot Candy",
+          "url": "https://newdecr.com/the-flavor-secret-behind-amazing-christmas-crockpot-candy/",
+          "last_pinned_date": "2026-12-02",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-01T04:51:50+00:00",
+          "days_since_pinned": 24
+        },
+        {
+          "slug": "loaded-potato-taco-bowl-weeknight-obsession-justified",
+          "title": "Loaded Potato Taco Bowl Weeknight Obsession Justified",
+          "url": "https://newdecr.com/loaded-potato-taco-bowl-weeknight-obsession-justified/",
+          "last_pinned_date": "2026-12-11",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-21T16:27:24+00:00",
+          "days_since_pinned": 15
+        },
+        {
+          "slug": "spooky-sweet-fun-full-guide-to-making-best-halloween-decorative-cookies",
+          "title": "Spooky Sweet Fun Full Guide to Making Best Halloween Decorative Cookies",
+          "url": "https://newdecr.com/spooky-sweet-fun-full-guide-to-making-best-halloween-decorative-cookies/",
+          "last_pinned_date": "2026-12-15",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-21T07:48:39+00:00",
+          "days_since_pinned": 11
+        },
+        {
+          "slug": "heart-shaped-sugar-cookies-royal-icing-valentines-day",
+          "title": "Heart Shaped Sugar Cookies Royal Icing Valentines Day",
+          "url": "https://newdecr.com/heart-shaped-sugar-cookies-royal-icing-valentines-day/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-12-19",
+          "is_new": true,
+          "lastmod": "2026-12-18T13:19:17+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "cajun-hot-honey-shrimp-better-than-storebought-so-easy",
+          "title": "Cajun Hot Honey Shrimp Better Than Storebought So Easy",
+          "url": "https://newdecr.com/cajun-hot-honey-shrimp-better-than-storebought-so-easy/",
+          "last_pinned_date": "2026-12-04",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-15T05:25:23+00:00",
+          "days_since_pinned": 22
+        },
+        {
+          "slug": "crispy-air-fried-chicken-dumplings-current-new-favorite-appetiser",
+          "title": "Crispy Air Fried Chicken Dumplings Current New Favorite Appetiser",
+          "url": "https://newdecr.com/crispy-air-fried-chicken-dumplings-current-new-favorite-appetiser/",
+          "last_pinned_date": "2026-12-09",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-07-01T04:07:10+00:00",
+          "days_since_pinned": 17
+        },
+        {
+          "slug": "air-fryer-garlic-parmesan-shrimp-your-new-weeknight-hero",
+          "title": "Air Fryer Garlic Parmesan Shrimp Your New Weeknight Hero",
+          "url": "https://newdecr.com/air-fryer-garlic-parmesan-shrimp-your-new-weeknight-hero/",
+          "last_pinned_date": "2026-12-04",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-20T19:59:53+00:00",
+          "days_since_pinned": 22
+        },
+        {
+          "slug": "the-holiday-mini-sliders-bar-your-easy-crowd-pleaser",
+          "title": "The Holiday Mini Sliders Bar Your Easy Crowd Pleaser",
+          "url": "https://newdecr.com/the-holiday-mini-sliders-bar-your-easy-crowd-pleaser/",
+          "last_pinned_date": "2026-12-04",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-17T18:26:01+00:00",
+          "days_since_pinned": 22
+        },
+        {
+          "slug": "hearty-italian-meatball-soup-my-cherished-comfort-dish",
+          "title": "Hearty Italian Meatball Soup My Cherished Comfort Dish",
+          "url": "https://newdecr.com/hearty-italian-meatball-soup-my-cherished-comfort-dish/",
+          "last_pinned_date": "2026-12-15",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-27T16:47:38+00:00",
+          "days_since_pinned": 11
+        }
+      ],
+      "itemStatuses": {
+        "easy-comfort-effortless-champagne-jello-shots-for-new-years-eve": "pending",
+        "can-four-ingredients-really-make-exquisite-bacon-cheese-rolls": "pending",
+        "savory-umami-creamy-ravioli-soup-a-comforting-bowl": "pending",
+        "cinnamon-roll-apple-lasagna-the-upgraded-cinnamon-roll": "pending",
+        "brown-sugar-overnight-oats-your-easy-delicious-morning-fix": "pending",
+        "weekend-brunch-favorite-crispy-salt-and-vinegar-wings": "pending",
+        "the-flavor-secret-behind-amazing-christmas-crockpot-candy": "pending",
+        "loaded-potato-taco-bowl-weeknight-obsession-justified": "pending",
+        "spooky-sweet-fun-full-guide-to-making-best-halloween-decorative-cookies": "pending",
+        "heart-shaped-sugar-cookies-royal-icing-valentines-day": "pending",
+        "cajun-hot-honey-shrimp-better-than-storebought-so-easy": "pending",
+        "crispy-air-fried-chicken-dumplings-current-new-favorite-appetiser": "pending",
+        "air-fryer-garlic-parmesan-shrimp-your-new-weeknight-hero": "pending",
+        "the-holiday-mini-sliders-bar-your-easy-crowd-pleaser": "pending",
+        "hearty-italian-meatball-soup-my-cherished-comfort-dish": "pending"
+      },
+      "cardMessageIds": {
+        "easy-comfort-effortless-champagne-jello-shots-for-new-years-eve": 2483,
+        "can-four-ingredients-really-make-exquisite-bacon-cheese-rolls": 2484,
+        "savory-umami-creamy-ravioli-soup-a-comforting-bowl": 2485,
+        "cinnamon-roll-apple-lasagna-the-upgraded-cinnamon-roll": 2486,
+        "brown-sugar-overnight-oats-your-easy-delicious-morning-fix": 2487,
+        "weekend-brunch-favorite-crispy-salt-and-vinegar-wings": 2488,
+        "the-flavor-secret-behind-amazing-christmas-crockpot-candy": 2489,
+        "loaded-potato-taco-bowl-weeknight-obsession-justified": 2490,
+        "spooky-sweet-fun-full-guide-to-making-best-halloween-decorative-cookies": 2491,
+        "heart-shaped-sugar-cookies-royal-icing-valentines-day": 2492,
+        "cajun-hot-honey-shrimp-better-than-storebought-so-easy": 2493,
+        "crispy-air-fried-chicken-dumplings-current-new-favorite-appetiser": 2494,
+        "air-fryer-garlic-parmesan-shrimp-your-new-weeknight-hero": 2495,
+        "the-holiday-mini-sliders-bar-your-easy-crowd-pleaser": 2496,
+        "hearty-italian-meatball-soup-my-cherished-comfort-dish": 2497
+      },
+      "thinPoolWarning": false,
+      "eligiblePoolSize": 175
     }
   },
   "daily_selections": {
@@ -8464,6 +8690,23 @@
       "escape-to-the-tropics-with-this-easy-pina-colada-chia-pudding",
       "ghost-oreo-balls-spooky-sweet-treats-for-halloween",
       "christmas-sugar-cookies-your-family-will-adore"
+    ],
+    "2026-12-26": [
+      "easy-comfort-effortless-champagne-jello-shots-for-new-years-eve",
+      "can-four-ingredients-really-make-exquisite-bacon-cheese-rolls",
+      "savory-umami-creamy-ravioli-soup-a-comforting-bowl",
+      "cinnamon-roll-apple-lasagna-the-upgraded-cinnamon-roll",
+      "brown-sugar-overnight-oats-your-easy-delicious-morning-fix",
+      "weekend-brunch-favorite-crispy-salt-and-vinegar-wings",
+      "the-flavor-secret-behind-amazing-christmas-crockpot-candy",
+      "loaded-potato-taco-bowl-weeknight-obsession-justified",
+      "spooky-sweet-fun-full-guide-to-making-best-halloween-decorative-cookies",
+      "heart-shaped-sugar-cookies-royal-icing-valentines-day",
+      "cajun-hot-honey-shrimp-better-than-storebought-so-easy",
+      "crispy-air-fried-chicken-dumplings-current-new-favorite-appetiser",
+      "air-fryer-garlic-parmesan-shrimp-your-new-weeknight-hero",
+      "the-holiday-mini-sliders-bar-your-easy-crowd-pleaser",
+      "hearty-italian-meatball-soup-my-cherished-comfort-dish"
     ]
   }
 }
