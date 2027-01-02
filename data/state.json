@@ -9401,6 +9401,208 @@
       },
       "thinPoolWarning": false,
       "eligiblePoolSize": 175
+    },
+    "2027-01-02": {
+      "date": "2027-01-02",
+      "recipes": [
+        {
+          "slug": "savory-umami-creamy-ravioli-soup-a-comforting-bowl",
+          "title": "Savory Umami Creamy Ravioli Soup a Comforting Bowl",
+          "url": "https://newdecr.com/savory-umami-creamy-ravioli-soup-a-comforting-bowl/",
+          "last_pinned_date": "2026-12-02",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-03T16:29:21+00:00",
+          "days_since_pinned": 31
+        },
+        {
+          "slug": "sweet-tangy-garlic-herb-roasted-turkey-delight",
+          "title": "Sweet Tangy Garlic Herb Roasted Turkey Delight",
+          "url": "https://newdecr.com/sweet-tangy-garlic-herb-roasted-turkey-delight/",
+          "last_pinned_date": "2026-12-06",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-01T09:12:46+00:00",
+          "days_since_pinned": 27
+        },
+        {
+          "slug": "sweet-tangy-perfectly-balanced-sweet-potato-casserole",
+          "title": "Sweet Tangy Perfectly Balanced Sweet Potato Casserole",
+          "url": "https://newdecr.com/sweet-tangy-perfectly-balanced-sweet-potato-casserole/",
+          "last_pinned_date": "2026-11-30",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-23T05:53:47+00:00",
+          "days_since_pinned": 33
+        },
+        {
+          "slug": "versatile-mini-pancake-bites-perfect-for-any-meal",
+          "title": "Versatile Mini Pancake Bites Perfect for Any Meal",
+          "url": "https://newdecr.com/versatile-mini-pancake-bites-perfect-for-any-meal/",
+          "last_pinned_date": "2026-12-07",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-31T17:01:05+00:00",
+          "days_since_pinned": 26
+        },
+        {
+          "slug": "spooky-witch-finger-cookies-a-family-sunday-dinner-treat",
+          "title": "Spooky Witch Finger Cookies a Family Sunday Dinner Treat",
+          "url": "https://newdecr.com/spooky-witch-finger-cookies-a-family-sunday-dinner-treat/",
+          "last_pinned_date": "2026-12-15",
+          "times_pinned": 2,
+          "is_new": false,
+          "days_since_pinned": 18
+        },
+        {
+          "slug": "sweet-peach-lemonade-your-go-to-summer-sip",
+          "title": "Sweet Peach Lemonade Summer Sip",
+          "url": "https://newdecr.com/sweet-peach-lemonade-your-go-to-summer-sip/",
+          "last_pinned_date": "2026-11-26",
+          "times_pinned": 2,
+          "is_new": false,
+          "days_since_pinned": 37
+        },
+        {
+          "slug": "how-restaurant-chefs-make-a-perfect-prime-rib-roast",
+          "title": "How Restaurant Chefs Make a Perfect Prime Rib Roast",
+          "url": "https://newdecr.com/how-restaurant-chefs-make-a-perfect-prime-rib-roast/",
+          "last_pinned_date": "2026-12-04",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-14T18:37:38+00:00",
+          "days_since_pinned": 29
+        },
+        {
+          "slug": "slow-cooker-beef-short-ribs",
+          "title": "Slow Cooker Beef Short Ribs",
+          "url": "https://newdecr.com/slow-cooker-beef-short-ribs/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-12-21",
+          "is_new": true,
+          "lastmod": "2026-12-20T05:55:17+00:00",
+          "days_since_pinned": null
+        },
+        {
+          "slug": "pumpkin-tres-leches-cake-effortless-dessert-magic",
+          "title": "Pumpkin Tres Leches Cake Effortless Dessert Magic",
+          "url": "https://newdecr.com/pumpkin-tres-leches-cake-effortless-dessert-magic/",
+          "last_pinned_date": "2026-12-15",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-09-28T18:49:01+00:00",
+          "days_since_pinned": 18
+        },
+        {
+          "slug": "sweet-potato-turkey-chili-fall-dinner-hack",
+          "title": "Sweet Potato Turkey Chili Fall Dinner Hack",
+          "url": "https://newdecr.com/sweet-potato-turkey-chili-fall-dinner-hack/",
+          "last_pinned_date": "2026-12-10",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-06T13:30:48+00:00",
+          "days_since_pinned": 23
+        },
+        {
+          "slug": "brown-sugar-overnight-oats-your-easy-delicious-morning-fix",
+          "title": "Brown Sugar Overnight Oats Your Easy Delicious Morning Fix",
+          "url": "https://newdecr.com/brown-sugar-overnight-oats-your-easy-delicious-morning-fix/",
+          "last_pinned_date": "2026-11-30",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-05T13:09:59+00:00",
+          "days_since_pinned": 33
+        },
+        {
+          "slug": "easy-duchess-potatoes-fluffy-and-full-of-flavor-evening-snacks",
+          "title": "Easy Duchess Potatoes Fluffy and Full of Flavor Evening Snacks",
+          "url": "https://newdecr.com/easy-duchess-potatoes-fluffy-and-full-of-flavor-evening-snacks/",
+          "last_pinned_date": "2026-12-08",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-08-31T14:45:04+00:00",
+          "days_since_pinned": 25
+        },
+        {
+          "slug": "churu-chicken-amarillo-your-next-favorite-comfort-food",
+          "title": "Churu Chicken Amarillo Your Next Favorite Comfort Food",
+          "url": "https://newdecr.com/churu-chicken-amarillo-your-next-favorite-comfort-food/",
+          "last_pinned_date": "2026-12-02",
+          "times_pinned": 1,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-04-20T19:58:18+00:00",
+          "days_since_pinned": 31
+        },
+        {
+          "slug": "hands-down-the-best-honey-baked-ham-youll-ever-make",
+          "title": "Hands Down the Best Honey Baked Ham Youll Ever Make",
+          "url": "https://newdecr.com/hands-down-the-best-honey-baked-ham-youll-ever-make/",
+          "last_pinned_date": "2026-12-09",
+          "times_pinned": 2,
+          "first_seen_date": "2026-11-26",
+          "is_new": false,
+          "lastmod": "2026-10-09T05:22:30+00:00",
+          "days_since_pinned": 24
+        },
+        {
+          "slug": "buffalo-chicken-dip",
+          "title": "Buffalo Chicken Dip",
+          "url": "https://newdecr.com/buffalo-chicken-dip/",
+          "last_pinned_date": null,
+          "times_pinned": 0,
+          "first_seen_date": "2026-12-26",
+          "is_new": true,
+          "lastmod": "2026-12-25T15:05:05+00:00",
+          "days_since_pinned": null
+        }
+      ],
+      "itemStatuses": {
+        "savory-umami-creamy-ravioli-soup-a-comforting-bowl": "pending",
+        "sweet-tangy-garlic-herb-roasted-turkey-delight": "pending",
+        "sweet-tangy-perfectly-balanced-sweet-potato-casserole": "pending",
+        "versatile-mini-pancake-bites-perfect-for-any-meal": "pending",
+        "spooky-witch-finger-cookies-a-family-sunday-dinner-treat": "pending",
+        "sweet-peach-lemonade-your-go-to-summer-sip": "pending",
+        "how-restaurant-chefs-make-a-perfect-prime-rib-roast": "pending",
+        "slow-cooker-beef-short-ribs": "pending",
+        "pumpkin-tres-leches-cake-effortless-dessert-magic": "pending",
+        "sweet-potato-turkey-chili-fall-dinner-hack": "pending",
+        "brown-sugar-overnight-oats-your-easy-delicious-morning-fix": "pending",
+        "easy-duchess-potatoes-fluffy-and-full-of-flavor-evening-snacks": "pending",
+        "churu-chicken-amarillo-your-next-favorite-comfort-food": "pending",
+        "hands-down-the-best-honey-baked-ham-youll-ever-make": "pending",
+        "buffalo-chicken-dip": "pending"
+      },
+      "cardMessageIds": {
+        "savory-umami-creamy-ravioli-soup-a-comforting-bowl": 2597,
+        "sweet-tangy-garlic-herb-roasted-turkey-delight": 2598,
+        "sweet-tangy-perfectly-balanced-sweet-potato-casserole": 2599,
+        "versatile-mini-pancake-bites-perfect-for-any-meal": 2600,
+        "spooky-witch-finger-cookies-a-family-sunday-dinner-treat": 2601,
+        "sweet-peach-lemonade-your-go-to-summer-sip": 2602,
+        "how-restaurant-chefs-make-a-perfect-prime-rib-roast": 2603,
+        "slow-cooker-beef-short-ribs": 2604,
+        "pumpkin-tres-leches-cake-effortless-dessert-magic": 2605,
+        "sweet-potato-turkey-chili-fall-dinner-hack": 2606,
+        "brown-sugar-overnight-oats-your-easy-delicious-morning-fix": 2607,
+        "easy-duchess-potatoes-fluffy-and-full-of-flavor-evening-snacks": 2608,
+        "churu-chicken-amarillo-your-next-favorite-comfort-food": 2609,
+        "hands-down-the-best-honey-baked-ham-youll-ever-make": 2610,
+        "buffalo-chicken-dip": 2611
+      },
+      "thinPoolWarning": false,
+      "eligiblePoolSize": 175
     }
   },
   "daily_selections": {
@@ -10031,6 +10233,23 @@
       "how-to-make-puff-pastry-patties-in-haitian-style",
       "buffalo-chicken-dip",
       "warm-family-tradition-classic-irish-stew-recipe"
+    ],
+    "2027-01-02": [
+      "savory-umami-creamy-ravioli-soup-a-comforting-bowl",
+      "sweet-tangy-garlic-herb-roasted-turkey-delight",
+      "sweet-tangy-perfectly-balanced-sweet-potato-casserole",
+      "versatile-mini-pancake-bites-perfect-for-any-meal",
+      "spooky-witch-finger-cookies-a-family-sunday-dinner-treat",
+      "sweet-peach-lemonade-your-go-to-summer-sip",
+      "how-restaurant-chefs-make-a-perfect-prime-rib-roast",
+      "slow-cooker-beef-short-ribs",
+      "pumpkin-tres-leches-cake-effortless-dessert-magic",
+      "sweet-potato-turkey-chili-fall-dinner-hack",
+      "brown-sugar-overnight-oats-your-easy-delicious-morning-fix",
+      "easy-duchess-potatoes-fluffy-and-full-of-flavor-evening-snacks",
+      "churu-chicken-amarillo-your-next-favorite-comfort-food",
+      "hands-down-the-best-honey-baked-ham-youll-ever-make",
+      "buffalo-chicken-dip"
     ]
   }
 }
